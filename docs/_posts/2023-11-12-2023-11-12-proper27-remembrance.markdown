@@ -1,0 +1,74 @@
+---
+layout: post
+title:  "For Your Tomorrow"
+date:   2023-11-12
+blurb: "A Remembrance Sunday sermon preached at Booterstown. Kevin asks why we still remember nearly 80 years after the Second World War, and holds up Terence O'Neill and Yitzhak Rabin as examples of the courage that peacemaking needs."
+tags: Proper Special_Occasions
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[Original PDF](/assets/pdf/2023-11-12-proper27-remembrance.pdf)
+
+3rd Sunday before Advent – proper 27 – Remembrance Sunday – 2023 – year A – Booterstown
+
+‘At the going down of the sun and in the morning, we will remember them.’
+
+Ode to the fallen.
+
+The familiar closing words of the ode to the fallen that have woven themselves into the annual act of remembrance that is observed in churches right across our land on this the Sunday closest to Remembrance Day. Along with them we have the reading of the names of the fallen, the silence and the familiar words of our Old Testament reading from Isaiah that speaks of the nations beating their swords into ploughshares and Spears into pruning hooks.
+
+What is it that we are doing this day? What went through your minds as we heard the names of the fallen, as we stood in the silence that followed? Maybe some of you even thought. “Why are we still doing this, nearly 80 years after the end of the Second World War?” That is a perfectly valid question. What I want to do is to share with you this morning some of my own thoughts on this matter and explain why I think it is just as important to do this now as it was in previous generations.
+
+For some of you the memory of war, of the consequences of war is all too real. You may know of members of your family in previous generations who have died. A day such as this is the day to come before God with those memories.
+
+If you are of my generation, born immediately after the last war, our memories are at second hand. I think of my uncle, a pilot in Bomber Command, telling me of taking part in the big raids on the German cities. He spoke of the feeling of relief that he had survived another mission, of the anguish over the fate of those crews that had not come back and of the anguish for those living in the cities that he had just bombed. I think of two neighbours - 1 who had served in the Royal Navy during two of the major naval engagements of the Second World War; another, a Hungarian refugee who had been forced to fight on the Russian front. Each had their own stories of excitement and great suffering.
+
+Those who remember, those who served in the Second World War are getting fewer and fewer in number. Indeed. the time will shortly come when there will be no more veterans of the Second SecondWar still living. Should we continue to observe this day - or should we let it gently fizzle out? Year by year I am becoming more and more convinced that we should not. It is good to be reminded of the reality of war, the reality of casualties.
+
+Wars happen when things go badly wrong, they are a reminder of the fallen nature of man of the brokenness of humanity, of the power of sin to destroy. Our Old Testament lesson, from the book of the prophet Isaiah, speaks of a time when war will be no more. There will be no more war because God will be back in control in the hearts and minds of men and nations. In this new era weapons of war will be redundant:
+
+the sword will be beaten into a ploughshare,
+
+the spear into a pruning hook.
+
+There is a contrasting message in the book of the prophet Joel. Speaking of a time of impending crisis, he speaks of a time when the ploughshare will be fashioned into a sword and a pruning hook into a spear.
+
+To compare the two: Isaiah speaks of the peace of the coming Kingdom of God. Joel speaks to me of crises that happened in a fallen world that is still short of the Kingdom. Times when evil has to be resisted, has to be faced down.
+
+What we are reminded of on a day such as this is that there are occasions when the ploughshare had to be fashioned into a sword and the spear into the pruning hook; that there are times in our history when the world of international politics went badly wrong, when armed force was the only option.
+
+The reading of the names reminds us that, wars, however necessary we may feel them to be, are fought at great cost. As we hear the names read, even though most of us have no idea who they were, or even the families they came from, I am reminded that families just like my family lost brothers, sisters, children, parents. I am reminded that the freedoms we enjoy today did not just happen – they are the fruit of someone else’s sacrifice, someone else’s heartbreak.
+
+I go back to what I was saying a few minutes ago. Wars happen when things go badly wrong. I would link that to words from our Gospel reading:
+
+“Blessed are the peacemakers, for they will be called children of God.
+
+Matt 5.9
+
+As I read that I thought of the story of the creation of man in Genesis
+
+So God created humankind in his image,  
+in the image of God he created them;  
+male and female he created them. Gen 1:27
+
+That reminds me that peacemaking should be part of who we are as ones made in the image of God; images, icons of God in the worlds of today. Edmund Burke once said:
+
+Evil happens when good men do nothing.
+
+Peacemaking, peace keeping is not about platitudes. It is about justice and righteousness. Peace making is about courage, courage to seize opportunities. There are many examples of the consequences of failure to seize opportunities. Close to home I often ask myself if, at the time of the Civil Rights Campaign in Northern Ireland in the late 1960’s, moderate Unionism had been prepared to engage with moderate Nationalism would we have had the trauma of the Troubles in Northern Ireland that still leaves Northern Ireland divided? Rather than pursue the very modest initiatives of the then Prime Minister, Terence O’Neill, too many listened to the strident voices of those who accused O’Neill of selling out the people of Ulster as epitomized by such as the late Ian Paisley. Over the last five weeks we have witnessed the appalling barbarity of the Hamas attack on Israel on October 7th and the ensuing near total devastation of Gaza City and much of the Gaza strip. People are asking what will happen after this particular stage in the conflict, what are the chances of restoring the Two State Solution envisaged in the Oslo Accords signed in 1993 following negotiations between Yitzak Rabin and Yasser Arafat. Shortly afterwards Rabin, himself a former Israeli army commander, was assassinated by an extremist. His death has cast a shadow over those who would seek to follow his example.
+
+Terence O’Neill, Yitzak Rabin are examples of the courage of the peacemaker, and the consequences of not following their lead. On a day such as this we honour the sacrifice of those who gave their lives in the wars of the last century, those who died in the course of UN peace keeping missions. The Kohima inscription represents a challenge to each succeeding generation as to what we do with that sacrifice.
+
+When you go home, tell them of us and say,
+
+‘For your tomorrow, we gave our today '
+
+Do we take their ‘todays’ for granted? What sort of tomorrow, what sort of society, what sort of politics do we want? Are we prepared to support the sort of politics, whether from the right or from the left, that is prepared to address the basic problems that plague our national politics, our international politics? A politics that is prepared to address fundamental issues of justice, of peace at home and abroad. The sort of politics that motivated the likes of Yitzak Rabin. Or do we resign ourselves to the continuing cycle of conflict? Do we go down the road of populist politics – a politics that purports to offer easy short-term answers; a politics that avoids the fundamental problems; a politics that is built on fear, fear of the other, fear of the different.
+
+When you go home, tell them of us and say,
+
+‘For your tomorrow, we gave our today '

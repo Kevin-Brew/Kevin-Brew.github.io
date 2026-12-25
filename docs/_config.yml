@@ -30,7 +30,7 @@ url: "" # the base hostname & protocol for your site, e.g. http://example.com
 # Build settings
 #theme: minima
 #theme: bay_jekyll_theme
-remote_theme: eliottvincent/bay
+remote_theme: eliottvincent/bay@202f87c4ad1354f077662e34eac38eb7194a777a # Nov 2023 version. Versions from 2025 on do not compile on GitHub Pages
 
 plugins:
   - jekyll-feed

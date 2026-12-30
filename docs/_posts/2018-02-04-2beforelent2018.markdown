@@ -1,0 +1,54 @@
+---
+layout: post
+title:  "Everyone Is Searching for You"
+date:   2018-02-04
+blurb: "The disciples want to bring Jesus back to the people they know, but he is already looking to the next towns. On the day of a parish Confirmation, Kevin reflects on the pull of the local Church and the call to look beyond it."
+tags: Epiphany Lent
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[PDF](/assets/pdf/2beforelent2018.pdf)
+
+2nd Sunday before Lent – year B – 2018
+
+Gospel Mark 1:29-39
+
+And Simon and his companions hunted for him. When they found him, they said to him, “Everyone is searching for you.” Mark 1:36,37
+
+We have continued this morning in our reading of St Mark’s Gospel. Last Sunday he was in the synagogue at Capernaum. We heard of the impact he made on those who heard him, he speaks as one with authority, not like the scribes.
+
+This is followed in our reading today by a string of activity, the healing of Peter’s mother-in-law, the crowds converging on the house he was staying in, bringing their sick that he might heal them; he healed many who were sick, he castout many demons.
+
+Then we read that the following morning, while it was still dark, he slipped out of the house and found a quiet spot to pray. Prayer is very much a feature of the life of Jesus. We read of particular times of prayer, such as in Gethsemane, but here it is presented a part of a pattern of life.
+
+Then, even in the quiet of this desert spot, activity breaks in.
+
+And Simon and his companions hunted for him. When they found him, they said to him, “Everyone is searching for you.”
+
+Lord, where are you? Don’t you know there are things to be done, people to see? People they know, people they have grown up with are looking for Jesus. They want people to meet him; they want people to be touched by him. It is almost as if those who have been called to be disciples, called to be followers are, without thinking about it, bringing something of their own agenda.
+
+There is nothing extraordinary about this. Our primary experience of Church is local. This is where we worship. I remember hearing of words of one of my predecessors in Mountmellick, Rev Alfred Buchanan, who later became Dean of Kildare. He was speaking of the registers that are kept within a Parish. We have records of how many people attended a particular service, who was buried, who was baptised, who was married, who was confirmed. Yet, he went on, there is no record of those who may have come in deep worry about themselves or a loved one, or maybe with something on their conscience who have within the confines of this place found peace. Or in the simple smile and handshake of another fellow worshipper realised that they were not alone.
+
+And so our primary experience of the Church is local – we interact with one another, we encourage one another. But the Church is more than the local Church, more than the local congregation. The local congregation, as part of the Body of Christ, can never be the total Church. No one community, no one denomination can embody Christ, can contain Christ, can own Christ. And so Jesus tells the disciples who come looking for him, calling him back into the local situation:
+
+“Let us go on to the neighbouring towns, so that I may proclaim the message there also; for that is what I came out to do.”
+
+And so there is a local and a universal dimension to the Church. The diocesan structure of our Church models something of that – we meet Sunday by Sunday as a local congregation, This afternoon, in our service of Confirmation, we will welcome the Archbishop as, in the name of the whole Church he will confirm those from our own Parish of Howth and also from Malahide who are presenting themselves for confirmation.
+
+Jesus’ words to his disciples:
+
+“Let us go on to the neighbouring towns, so that I may proclaim the message there also; for that is what I came out to do.”
+
+call to mind words of Jesus we find in John’s Gospel, as he speaks of himself as the Good Shepherd.
+
+I have other sheep that do not belong to this fold. I must bring them also, and they will listen to my voice. So there will be one flock, one shepherd. John 10:16
+
+Coming back to the local Church, the Church as we experience it, the Church within which we live and worship and witness; even in the local there are those who are outside. There are those who have come to live from another part of the country, another part of Europe, another part of the world; those of different culture, those of different traditions but they still share a common humanity. There are those who grew up in this area, maybe belonged to this Parish and worshipped among us, who for a variety of reasons no longer worship with us. They too are made in the image of God; they too are beloved of Christ.
+
+The local Church must be open to becoming their Church. We have just completed a significant project that many feared would be beyond us. Now, having secured the physical structure of the Church, we embark upon the next step on the journey. We recognised in the disciples’ desire for Jesus to respond to those who were near, who were part of their community, something of the temptation of the local Church to stay local, to simply respond to its own needs and priorities.
+
+May we respond in our own day and situation to Jesus’ call to look beyond our own immediate needs and priorities. So, as I said a couple of weeks ago, in these coming two years I am inviting people reflect on the changing situation in which this particular part of the Church, the Body of Christ is placed, to dream dreams, that those who come among us may find a welcome and that together, as one body, we may show Christ to the world.

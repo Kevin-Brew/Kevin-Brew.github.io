@@ -1,0 +1,63 @@
+---
+layout: post
+title:  "Your Old Men Shall Dream Dreams"
+date:   2018-05-20
+blurb: "At Pentecost Kevin remembers hearing Beyers Naudé, the South African churchman who opposed apartheid. With Martin Luther King and Ray Davey of Corrymeela, he shows the Spirit at work in dreamers who say that things can and must be different."
+tags: Easter
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[PDF](/assets/pdf/pentecost2018.pdf)
+
+PENTECOST – 2018 – Year B
+
+<sup>17</sup>“In the last days it will be, God declares,  
+that I will pour out my Spirit upon all flesh,  
+and your sons and your daughters shall prophesy,  
+and your young men shall see visions,  
+and your old men shall dream dreams. Acts 2:17
+
+Words from our first Lesson from the Acts of the Apostles, Luke’s account of the events of the first Day of Pentecost, the outpouring of the Holy Spirit on the Apostles as they waited in the Upper Room. Emboldened by what they had experienced, empowered to speak, bystanders react in a mixture of amazement and derision as they hear the Gospel in their own tongue. Peter, speaking on behalf of the Twelve, then addresses the crowd, beginning with words from the Prophet Joel. In their original setting these words represented a prelude to disaster. On the lips of Peter they represent an announcement of God initiating a new beginning.
+
+<sup>17</sup>“In the last days it will be, God declares,  
+that I will pour out my Spirit upon all flesh,  
+and your sons and your daughters shall prophesy,  
+and your young men shall see visions,  
+and your old men shall dream dreams.
+
+As I read those words, my mind went back to a conference organised by Christian Aid at which the main speaker was Dr Beyers Naudé, recently appointed as Secretary of the South African Council of Churches, in succession to Bishop Desmond Tutu. Ordained to the Dutch Reformed Church, Dr Beyers Naudé, had become a passionate opponent of apartheid following the Sharpeville massacre and had for an extended period of time been confined under a Banning Order, confining him to his house and forbidden to meet more than three people at a time. This was his first trip outside South African since the lifting of the banning order and South Africa was still a long way from the end of apartheid. The theme of his talks was ‘Africa – dreaming dreams.’ He spoke of the place of dreaming in the African consciousness, seeing beyond the barriers of the present to the potential of the future and he linked it to this speech by Peter at Pentecost.
+
+To go back for a minute to the work of the prophets. They were not there to be fortune tellers. They were there to call people to repentance, to call them back to God. Part of that was speaking very plainly of things that had gone badly wrong in society. And so they will speak of issues of justice – of merchants using crooked scales, of workers’ wages being withheld. They will condemn immorality in society. They pour scorn on the way in which lip service is paid to religion that has no impact on people’s daily life, painting a picture of the merchant asking when will this Sabbath be over so that I can get back to cheating my customer? When they talk of the future, it is often in terms of the consequences that will fall upon a society that refuses to change.
+
+So maybe we can say that part of the function of the prophet, the one in whom and through whom the Spirit of the Lord is active, is to say to the society of his day, ‘Things can be, things must be, different.’ This takes me to the passage from Joel that is quotes in our reading from the Acts of the Apostles, in Peter’s speech to the crowd after the coming of the Spirit.
+
+that I will pour out my Spirit upon all flesh,  
+and your sons and your daughters shall prophesy,  
+and your young men shall see visions,  
+and your old men shall dream dreams.
+
+You will often hear people saying; ‘So and so is an awful dreamer’. In dreams we imagine things differently to the way they are. Sometimes that is comforting, or in the case of a night mare distressing. One of the key moments in the American Civil Rights movement was a large march on Washington headed by the late Dr Martin Luther King. The speech he made that day has gone down in history.
+
+I say to you today, my friends, that in spite of the difficulties and frustrations of the moment, I still have a dream. It is a dream deeply rooted in the American dream. I have a dream that one day this nation will rise up and live out the true meaning of its creed: "We hold these truths to be self-evident: that all men are created equal."
+
+……..
+
+I have a dream that my four children will one day live in a nation where they will not be judged by the colour of their skin but by the content of their character.
+
+I have a dream today.
+
+This will be the day when all of God's children will be able to sing with a new meaning, "My country, 'tis of thee, sweet land of liberty, of thee I sing. Land where my fathers died, land of the pilgrim's pride, from every mountainside, let freedom ring."
+
+I have a dream ….. Martin Luther King Aug. 28, 1963
+
+One of the functions of the Spirit that I just want to leave with you today is that of inspiring and empowering the dreamers, the men and women who look upon the world, the society in which they are living, who challenge the complacency, the indifference of their fellow citizens, and say ‘This can be, this must be different.’ It was dreamers, visionaries such as Dr Beyers Naudé, who out of profound Christian conviction, not only recognised the injustice of apartheid but who, in face of trenchant opposition form his own community, worked tirelessly for its abolition.
+
+After hearing President F W de Klerk’s speech in 1994, declaring a new South Africa, he said 'Gee, at last! What I had dreamt, hoped and worked for is becoming a reality.'
+
+Coming closer to home, the late Rev Ray Davey, founder of the Corrymeela Community in Northern Ireland, came home from a Japanese prisoner of war camp. He became acutely aware of the many divisions, not only religious but also social, in Northern Ireland and dedicated himself to a ministry of reconciliation. During the darkest times of the Troubles, the Corrymeela Centre in Ballycastle became a refuge for those whose lives had been shattered by the violence but also a neutral place where some of the first tentative steps were taken in building bridges of understanding.
+
+May God raise up in each generation dreamers, men and women of vision, who will speak God’s word of truth, of justice, of integrity and may the world listen to their voice.

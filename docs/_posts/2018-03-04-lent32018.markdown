@@ -1,0 +1,62 @@
+---
+layout: post
+title:  "To Comfort the Afflicted and Afflict the Comfortable"
+date:   2018-03-04
+blurb: "The Jesus who overturned the tables in the Temple is harder to live with than 'Gentle Jesus, meek and mild'. Kevin asks how far we let the Gospel question our own values, taking the coming referendum on the 8th Amendment as his example."
+tags: Lent
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[PDF](/assets/pdf/lent32018.pdf)
+
+LENT 3 – Year B – 2018
+
+I just want to start with a saying that has often struck me: “The purpose of the Gospel is to comfort the afflicted and afflict the comfortable.” That came to my mind as I began to reflect on our Gospel reading for today, the account given to us by John of the cleansing of the Temple.
+
+As I continued to think about that I thought of that children’s hymn by Charles Wesley that begins ‘Gentle Jesus, meek and mild’. How does that sit with the picture of Jesus we have in today’s Gospel reading, of him making a whip out of chords and driving the merchants out of the Temple in Jerusalem?
+
+Which of these is closer to our own personal understanding of Jesus, of what he was like? Which one do we feel more comfortable with? I suppose it is that word comfortable going around in my mind. Consciously or subconsciously am I drawn to a picture of Jesus who is more in tune with my view of the world. Jesus is much bigger that my own particular understanding of who he is, what he came to do – greater than the height, the length, the depth of my own particular understanding.
+
+So let us try to engage with this Jesus who we encounter in the Temple, clearing out the money changers, those who sold animals in the Temple precincts. Those who witnessed it saw it as an attack on the traditions, on the very institution of the Temple and demand an explanation.
+
+“What sign can you show us for doing this?”
+
+By what authority are you doing this?
+
+There is something in Jesus who overturns tables; in the people he chose to mix with, to share table fellowship with; in his presumption to have the authority to forgive sins. Again and again we hear, ‘By what authority are you doing this?’.
+
+There is something timeless in Jesus’ practice of overturning tables, of challenging our attitudes, our priorities as individuals and as a society. And there is something in us that protests, ‘By what authority?’
+
+It is at this point that I find myself turning to the passage we read from Paul’s First Letter to the Church at Corinth:
+
+18 For the message about the cross is foolishness to those who are perishing, but to us who are being saved it is the power of God. 19 For it is written,
+
+“I will destroy the wisdom of the wise,
+
+and the discernment of the discerning I will thwart.”
+
+The word we have translated as destroy has connotations of total destruction, of making void.
+
+The foolishness of the cross is set over and against the wisdom of the world.
+
+<sup>25</sup>For God’s foolishness is wiser than human wisdom, and God’s weakness is stronger than human strength
+
+The word we have translated as weak is μωρὸν a word from which we derive our words moron, moronic. The word we have translated as weakness is ἀσθενὲς has connotations of feebleness, futility.
+
+In its apparent weakness and foolishness, there is something radically different, radically powerful about the Gospel.
+
+Going back to that figure of Jesus overturning the tables in the Temple, going back to the figure of Jesus overturning tables, challenging attitudes, challenging priorities in our own day, I find myself asking the question, ‘To what extent do we allow the Gospel, the values of the Gospel, the teachings of Jesus, to interrogate, to challenge our attitudes, our priorities as individuals, as a society?’
+
+As members of the Church of Ireland, we place great importance on the place of individual conscience. We are distrustful of any group that would seek to impose its will upon us. Having said that, it would be a mistake to equate conscience with what I would call ‘gut instinct’. We have a duty to inform, to educate our conscience. This will involve a careful reflection on the issues that are involved.
+
+Let us take as an example the issues surrounding the forthcoming referendum and the whole issue of abortion. The Archbishops of Armagh and Dublin have produced a joint statement which you will be able to find on our parish website. In this they draw a distinction between the arguments surrounding the removal of the 8th amendment from our Constitution and the proposed legislation to allow for unlimited access to abortion up to 12 weeks. As in 1982, the Church of Ireland would argue that the Constitution is no place in which to deal with detailed moral arguments. The Archbishops do not agree with unlimited access to abortion up to 12 weeks. In coming to our own decision, we need to identify fundamental issues.
+
+At conception a process begins that, unhindered, would lead to the birth of a human being. Any procedure that would terminate that process does involve the ending of a life. What we have to decide as a society is are there circumstances in which this is the better of two options. In arriving at this decision, we have to consider the health and well being of the mother.
+
+This is an example of what I mean when I say that we must allow the Gospel, the values of the Gospel to interrogate our attitudes, our values as individuals and as a society. These are complex decisions, for which there are frequently no easy, cut and dried answers. This is an occasion for open and honest discussion and quiet and reflective prayerful thought.
+
+May both sides in this complex argument respect the honesty and integrity of the other as we, as a society, come to a collective decision on this important issue.

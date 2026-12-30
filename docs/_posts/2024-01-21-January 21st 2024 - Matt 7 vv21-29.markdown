@@ -1,0 +1,92 @@
+---
+layout: post
+title:  "Not Everyone Who Says 'Lord, Lord'"
+date:   2024-01-21
+blurb: "Two parole hearings in The Shawshank Redemption, one rehearsed and one from the heart, open this address given at SPACE on Matthew 7. Kevin speaks of honesty and obedience as marks of a disciple, and of a Lord who stays with us when we fail."
+tags: Epiphany
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[PDF](/assets/pdf/January 21st 2024 - Matt 7 vv21-29.pdf)
+
+January 21st 2024 – Matthew 7:21-29 – SPACE
+
+YouTube clip: <https://youtu.be/cGo5rXUAH2o?feature=shared>
+
+Slide 6 – Discipleship
+
+There are certain films that make an impact on you; you remember them long after you first saw them. I think of the film Ghandhi. This deals with Ghandhi’s fight against racism first in South Africa and then in India and his non-violent campaign for Indian independence. The clip that we have just seen is from the film ‘Shawshank Redemption’. It tells the story of an American high security prison; it’s Gospel proclaiming, yet deeply corrupt, Governor and of two prisoners. There is a white prisoner Andy, jailed for a murder he did not commit and Red, a black prisoner jailed as a young man for a violent crime. We’ve just seen two parole hearings, ten years apart. In both of these hearings, Red faces the same question; ‘Do you think you’ve been rehabilitated?’
+
+At the first hearing, Red gives the answer that he hopes will get him out of jail. There is a nervous repetition of carefully rehearsed phrases. At the second hearing, Red speaks from the heart as he faces up to the awful reality of what he had done, the devasting effect on his own life. ‘I just wish I could talk to that stupid kid who committed that terrible crime. But I can’t. That time’s gone and all that’s left is this old man. I got to live with that.’
+
+What is the difference between those two hearings that resulted in two completely different outcomes, continued detention and release? I would suggest that the answer lies in those two old fashioned words; confession, a confession that manifests itself in repentance. For Red, release came when he faced up to what he had done.
+
+I just want to carry those thoughts over to our reading this morning as it opens:
+
+“Not everyone who says to me, ‘Lord, Lord,’ will enter the kingdom of heaven, but only the one who does the will of my Father in heaven.
+
+Matthew 7.21.
+
+Slide 7 – Not everyone who says ‘Lord, Lord’
+
+We’re quite used to reading accounts of Jesus rebuking those such as the religious leaders, those who take advantage of the poor and the marginalised. But this is different; this is not directed at those on the outside but at those on the inside; those who have protested that they were on Jesus’ side. ‘Lord, look what we have done for you, we’ve prophesied, we’ve done many impressive things.’
+
+But as we hear many times: man looks on the outward appearance; the Lord looks on the heart. Maybe that was the difference between those two parole hearings we watched at the beginning. In the first one Red was putting on a show to convince the Parole Board, maybe even himself. In the second one Red opens up his heart – what the Parole Board choose to do with that is up to them.
+
+Slide – What is on our heart?
+
+What is on our heart? What is beneath the surface that we present to the world? Jesus told a number of parables that tackle this one. Among them is the Parable of the Pharisee and the Tax Collector.
+
+The Pharisee, standing by himself, was praying thus, ‘God, I thank you that I am not like other people: thieves, rogues, adulterers, or even like this tax collector……...’ But the tax collector, standing far off, would not even look up to heaven, but was beating his breast and saying, ‘God, be merciful to me, a sinner!’ Luke 18:11-13
+
+It was of course the Tax Collector who went home justified. I often think that Jesus had more of a problem with those who thought they were good enough, the powerful, the religious, the respectable rather than those who knew they fell short. So one of the marks of our discipleship should be a fundamental honesty; honesty with ourselves, honesty with God.
+
+To return to our Lesson this morning:
+
+“Not everyone who says to me, ‘Lord, Lord,’ will enter the kingdom of heaven, but only the one who does the will of my Father in heaven.
+
+Matthew 7.21.
+
+‘Who does the will of my Father’. So along with honesty, there is obedience. This is about where faith meets life and life meets faith.
+
+Slide 8 – When the rubber hits the road
+
+The Americans have a lovely expression: ‘where the rubber hits the road’. It is about where our hopes, our ideals, our faith itself come face to face with reality. Sometimes that reality involves tragedy, with loss of health, of relationships; with those who betray our trust. And it hurts – and in our hurt we can do and say things that we regret – and then we feel that we have failed.
+
+Then I remember that I follow a Lord who promised to be with me always, to the very end of time. He is with me in my success and with me in my times of failure. Even when I lose sight of him, he never loses sight of me. This is brought out beautifully in the Letter to the Hebrews:
+
+For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who in every respect has been tested as we are, yet without sin. Let us therefore approach the throne of grace with boldness, so that we may receive mercy and find grace to help in time of need. Hebrews 4:15,16
+
+He has given us teaching. He stays beside us as we seek to follow him. In and through his presence he points us along the way that leads to life. He travels that way with us, offering us his strength; his forgiveness when we fail, his peace when we are confused.
+
+All he asks of us is ourselves; no pretensions, just as we are in all our strengths and weaknesses. He will take us and use us in the place and time in which we find ourselves that his kingdom may be advanced and his name glorified.
+
+There is a blessing I often use and will use at the end of this service:
+
+Slide 9 - Blessing
+
+Go, and know that the Lord goes with you:
+
+let him lead you each day into the quiet place
+
+of your heart, where he will speak with you;
+
+know that he watches over you –
+
+that he listens to you in gentle understanding,
+
+that he is with you always,
+
+wherever you are and however you may feel:
+
+and the blessing of God Almighty,
+
+the Father, the Son and the Holy Spirit
+
+be upon you and remain with you always.
+
+Amen.

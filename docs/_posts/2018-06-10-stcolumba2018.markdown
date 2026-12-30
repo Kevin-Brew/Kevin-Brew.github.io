@@ -1,0 +1,68 @@
+---
+layout: post
+title:  "Sir, We Wish to See Jesus"
+date:   2018-06-10
+blurb: "Columba's story includes a quarrel over a book, a battle and exile. Kevin draws on Article 26 and St Teresa of Avila to show how God works through flawed people, and how Christ is still to be seen in us."
+tags: Proper Special_Occasions
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[PDF](/assets/pdf/stcolumba2018.pdf)
+
+St Columba – 2018 – June 10th
+
+‘Sir, we wish to see Jesus’ John 12:21
+
+Words spoken by some Greeks (by definition outsiders) to disciples of Jesus. Words that feature in our Gospel reading for the Feast of St Columba, that was observed yesterday.
+
+Columba is recognised as one of the major figures in the early Irish Church, credited with the founding of the monastery on the island of Iona off the west coast of Scotland, a centre of spirituality to this day. This became a seat of learning, a place of pilgrimage and the place from which missionaries went to spread the Gospel across Scotland, the North of England and on into Europe.
+
+His history, as is the case with many major figures, is complex. A native of Donegal, Columba could claim descent from the High Kings of Ireland. He entered the monastic school of Movilla, near modern day Newtownards. He moved on to Clonard in County Meath, eventually being ordained priest and becoming a monk.
+
+Around 560 he became involved in a dispute with St Finian over a psalter Columba has copied in Clonard, intending to keep it. Finian demanded its return. This, along with another dispute, lead to conflict in which several men were killed. There was a move to excommunicate Columba but instead he was driven into exile. Columba himself, deeply troubled with what had happened, resolved to win for Christ as many as those who had perished in the conflict.
+
+As I re-read this story I realised it was a story of a man, with very human flaws, with a troubled and broken past, who was nonetheless used powerfully by God in the building up of his Church at a time when Europe was drifting back into the Dark Ages. As I thought on that my mind turned, as it rarely does I have to say, to one the our 39 Articles of Religion that you can find printed at the back of your Prayer Books. Article 26 appears under the heading: ‘Of the Unworthiness of the Ministers, which hinders not the effect of the Sacraments.’
+
+\[Although in the visible Church the evil be ever mingled with the good, and sometimes the evil have chief authority in the Ministration of the Word and Sacraments, yet forasmuch as they do not the same in their own name, but in Christ’s, and do minister by his commission and authority, we may use their Ministry, both in hearing the Word of God, and in receiving the Sacraments. Neither is the effect of Christ’s ordinance taken away by their wickedness, nor the grace of God’s gifts diminished from such as by faith, and rightly, do receive the Sacraments ministered unto them; which be effectual, because of Christ’s institution and promise, although they be ministered by evil men.
+
+Nevertheless, it appertaineth to the discipline of the Church, that inquiry be made of evil Ministers, and that they be accused by those that have knowledge of their offences; and finally, being found guilty, by just judgment be deposed.\]
+
+This article gives a very honest reflection of the reality of human frailty in all walks of life; but having done that makes the point that God’s purposes, God’s grace is not ultimately limited by that same human frailty.
+
+But of course these truths are not limited to those in positions of leadership, to iconic figures such as Columba in the history of the Church. This is true for each and everyone of us. This is at once quite sobering but it is in fact quite liberating. God’s kingdom is not worked out through my perfection, it is worked out in and through us in our daily lives As Paul reminds the Christians in Corinth in his second letter:
+
+But we have this treasure in clay jars, so that it may be made clear that this extraordinary power belongs to God and does not come from us. We are afflicted in every way, but not crushed; perplexed, but not driven to despair; persecuted, but not forsaken; struck down, but not destroyed; always carrying in the body the death of Jesus, so that the life of Jesus may also be made visible in our bodies. 2 Cor 5:7ff
+
+Thinking along these lines, we now turn to the portion appointed as our Gospel reading for St Columba’s day:
+
+<sup>20</sup>Among those who went up to worship at the festival were some Greeks. <sup>21</sup>They came to Philip ……. and said to him, ‘Sir, we wish to see Jesus.’ John 12:20,f
+
+‘We wish to see Jesus’ That for me set me thinking about what lies at the heart of the mission of the Church, set me thinking about how Christ is encountered in the world.
+
+I take as my starting point the prayer of St Teresa of Avila
+
+Christ has no body but yours,  
+No hands, no feet on earth but yours,  
+Yours are the eyes with which he looks  
+Compassion on this world,  
+Yours are the feet with which he walks to do good,  
+Yours are the hands, with which he blesses all the world.  
+Yours are the hands, yours are the feet,  
+Yours are the eyes, you are his body.  
+Christ has no body now but yours,  
+No hands, no feet on earth but yours,  
+Yours are the eyes with which he looks  
+compassion on this world.  
+Christ has no body now on earth but yours.
+
+He is seen, he is experienced in and through us – in and through, in and despite my weakness, my frailty, my failure. He takes my faith in all its imperfection. He takes my service in all its inadequacy. He has a way of breaking through, of lighting up the most unlikely of places, the most unlikely of people. I think that is what Paul was about when he wrote those words to that troublesome, enthusiastic, imperfect Church in Corinth.
+
+But we have this treasure in clay jars, so that it may be made clear that this extraordinary power belongs to God and does not come from us.
+
+He takes us, he takes our service in all its imperfection and inadequacy, he makes up what is lacking – he has chosen our feet, our hands, our lips to make himself known to the world at large.
+
+‘Sir, we wish to see Jesus.’ Lord make yourself known in us, yes, even in us.

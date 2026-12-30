@@ -1,0 +1,60 @@
+---
+layout: post
+title:  "When Our Heroes Let Us Down"
+date:   2012-07-29
+blurb: "A promised ride on his father's Norton motorbike that never happened helps Kevin speak about disappointment. He contrasts King David, who abused his power, with Jesus, who refused the crown the crowd wanted to give him."
+tags: Proper Special_Occasions
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[Original PDF](/assets/pdf/proper122012.pdf)
+
+PROPER 12 – 2012 – Year B
+
+– Trinity 8
+
+I want to begin this morning by asking you to cast your mind back. I want you to try and remember a time when a person you really looked up to, a parent, a teacher, clergyman or whatever, let you down, disappointed you in some way. I am not so much looking for an adult memory as one in child hood. Something that was promised, or perceived to be promised, that was not delivered upon. it may not have seemed important to the other person involved – but it was to you. At that moment of disappointment all the other good points of the person were clouded out.
+
+I remember when I was a young child my father had a lovely old Norton motorbike. Occasionally he would take my older brother for a ride on it – how I longed for the day when I would be big enough to be taken. Dad had always said when I was eleven he would take me for a ride. Then I overheard him telling my mother that he was going to sell the bike and I suddenly realised that the promised ride was never going to happen – I can still recall the feeling of disappointment and of being let down. It was totally irrational as only a nine year old can be. My total faith in adults was shaken. Looking at it another way my faith became mmore realistic – I came to love and trust my father with his weaknesses as well as his many strengths.
+
+Today, in our Old Testament Lesson, we have read of someone who was a hero to his people letting himself and them down. Over the last few weeks we have been following the story of David; from his being called away from the flock to be anointed by Samual as King to succeed Saul; his defeat of Goliath; his acknowledgement as King by the tribes of Israel and the establishment of Jerusalem as his capital. It was a golden era in the history of the Jewish people. Today we read of one of the darker episodes in David’s life, of his adulterous relationship with Bathsheba and his making arrangements for the certain death of her husband on the battlefield.
+
+There is no attempt to idealise David – he is presented warts and all. There is no doubt that David was powerfully used by God; the expected Messiah is still to be of the house of David – he was used by God but he most certainly was not God.
+
+This is a reminder to us that all human role models, all human leaders are fallible. It is worth keeping that in mind in our own day. Human beings can disappoint us – sometimes our expectations of them are unreal and we imprison them in our expectations of their perfection. Human beings, being human, can fall prey to temptation and weakness and fail.
+
+In Church we pray on a regular basis for those called to leadership, that God may work in them and through them to bring peace and justice into our broken and hurting world. Not that we would see any of them as perfect or infallible; rather we are asking that God would work through their strengths and their weaknesses to further his purposes.
+
+As we look back over the story of David, we have seen David, outwardly weak but confident in God’s power, felled Goliath with a sling. Today we have read of David, outwardly strong but departing from God, crumbling.
+
+Turning to our Gospel passage, this morning we have departed from the Gospel according to St Mark. Over the next few weeks we will be reading from John, chapter 6. This section of the Fourth Gospel gives John’s account of the feeding of the five thousand, Jesus walking on the water and stilling the storm and Jesus’ teaching on himself as the bread of life.
+
+You recall from the portion we read today, after the feeding of the multitude, the crowd wanted to seize Jesus and make him King on the spot. What we have in our Old Testament and Gospel passages is a contrast between two kings. David had all the trappings and privileges of power and abused them for his own selfish ends. Jesus was offered those same trappings and privileges and refused them. The crowd were looking for another David, a great leader. Jesus, the true successor of David, would not be limited by their expectations. for the Kingship the crowd sought and the Kingship that Jesus offered were not compatible.
+
+In feeding them, Jesus had satisfied the needs of the crowd but he was not prepared to satisfy their demands and so he withdrew. Jesus offered a Kingship that met their ultimate needs based on self sacrifice and service. As the Gospel story unfolds, Jesus’ Kingship becomes more and more unwelcome, more and more threatening until the final show down at the cross. How often we can fall into the same mistake as the crowd. Even in our most sincere prayers before God we find ourselves looking for God to do what we want him to do rather than seeking to understand what he is doing in our lives and the lives of those for whom we pray – in doing that we are treating him as a human leader who can pressurised into our way of thinking rather than coming to him as our Lord, as one to be served and worshipped.
+
+At one level the story of David is a part of that timeless story of those in positions of power and privilege abusing their privilege for selfish ends. But it is a lot more than that. There is no attempt to idealise David – he is presented warts and all. There is no doubt that David was powerfully used by God; the expected Messiah is still to be of the house of David – he was used by God but he most certainly was not God.
+
+It is a reminder that God can work in and through human frailty. He worked through David as he was. God can and does take even the likes of you and me to do his work in the world of today.
+
+Prayer of Saint Francis of Assisi
+
+Lord, make me an instrument of your peace.  
+Where there is hatred, let me sow love;  
+where there is injury, pardon;  
+where there is doubt, faith;  
+where there is despair, hope;  
+where there is darkness, light;  
+and where there is sadness, joy.
+
+O Divine Master, grant that I may not so much seek  
+to be consoled as to console;  
+to be understood as to understand;  
+to be loved as to love.  
+For it is in giving that we receive;  
+it is in pardoning that we are pardoned;  
+and it is in dying that we are born to eternal life. Amen

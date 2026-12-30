@@ -1,0 +1,81 @@
+---
+layout: post
+title:  "I Have Called You Friends"
+date:   2018-05-06
+blurb: "On the day of a baptism in Howth, Kevin continues through the first letter of John. Love received and answered makes a difference, and Jesus calls his followers friends, no longer onlookers but instruments of the Kingdom."
+tags: Easter
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[PDF](/assets/pdf/6ofeaster2018.pdf)
+
+6th Sunday of Easter – 2018 – Year B
+
+Over these last two weeks we have been reading and reflecting on the 1st letter of John. As part and parcel of this we have been thinking through the whole issue of love. Last week, we picked up on the whole theme of mutual abiding – God abiding in us – us abiding in God.
+
+There is nothing here of love at a distance. Instead there is a disarming intimacy to this. There is the loved and the beloved who are in turn the beloved and the loved. There is in that relationship of love the whole dimension of response: God’s love for us evoking our own response of our love for God that in turn brings forth in us a love for one another. As Jesus says in our Gospel reading:
+
+Jesus said to his disciples: <sup>9</sup>‘As the Father has loved me, so I have loved you; abide in my love. <sup>10</sup>If you keep my commandments, you will abide in my love, just as I have kept my Father’s commandments and abide in his love ……. <sup>12</sup>‘This is my commandment, that you love one another as I have loved you. John 15:7ff
+
+Of course, we do not love everyone equally. There are particular ones for whom we have a particular commitment. The other night I met with a couple who are planning their marriage next year. I asked, as I often asked, ‘How did all this begin? The story is always different but always one of mutual attraction, developing into friendship, and on into love and culminating in commitment – this is the person I want to spend the rest of my life with.
+
+This morning, at our 11 o’clock service, we will be welcoming Daniel Jackson into the fellowship of the Church in Baptism. I often think that in the relationship of parent and very small child we get a lovely picture of mutual, unconditional love. Then, as Daniel grows up, as he experiences the love of Mum and Dad and Jesus to be a member of the Jackson and Dillon family, what it means to be a member of the family of the Church.
+
+Love received, love responded to actually makes a difference. I go back to this business of Jesus abiding in me and me abiding in Jesus. This is not, as I say, love at a distance. There is something very personal, very intimate about this. Jesus draws his followers into a deeper relationship as he tells them:
+
+<sup>14</sup>You are my friends if you do what I command you. <sup>15</sup>I do not call you servants any longer, because the servant does not know what the master is doing; but I have called you friends, because I have made known to you everything that I have heard from my Father. John 15:14ff
+
+As the Gospel writer presents us with this picture of Jesus in the upper room on the night before he dies; we hear Jesus leading his disciples into a deeper understanding of discipleship. They have up to this point been on the side-lines as he taught, as he healed, as he confronted the authorities. They have been witnesses, now they are called to be instruments of the Kingdom.
+
+This is what we are called to in Baptism. We are not just observers, we are called to be instruments of the Kingdom. This is brought out in the promises that will be made on this child’s behalf, that are made at Confirmation.
+
+In baptism, God calls us from darkness into his marvellous light.  
+To follow Christ means dying to sin and rising to new life with him.
+
+Therefore I ask:
+
+Do you reject the devil and all proud rebellion against God?
+
+I reject them.
+
+Do you renounce the deceit and corruption of evil?
+
+I renounce them.
+
+Do you repent of the sins that separate us from God and neighbour?
+
+I repent of them.
+
+Do you turn to Christ as Saviour?
+
+I turn to Christ.
+
+Do you submit to Christ as Lord?
+
+I submit to Christ.
+
+Do you come to Christ, the Way, the Truth and the Life?
+
+I come to Christ.
+
+As I always say, these are questions not of people who have arrived, who have all the answers. These are questions of people on a journey, a journey undertaken in the company of Christ, a journey into Christ.
+
+Jesus goes on to say to his disciples that night:
+
+<sup>16</sup>You did not choose me but I chose you. And I appointed you to go and bear fruit, fruit that will last,
+
+Words not just for disciples in an upper room; these are words to Christians of every generation. God has a purpose for us as individuals, as a community. We are called to be different, called to make a difference in the world in which we live and move. We are called to be salt, leaven, light in our homes, in our schools, in our places of work and recreation.
+
+At the end of the service of Baptism we say to the newly baptised:
+
+You have received the light of Christ;  
+walk in this light all the days of your life.
+
+Shine as a light in the world  
+to the glory of God the Father.
+
+May we, who have received the light of Christ, truly shine as a light in the world.

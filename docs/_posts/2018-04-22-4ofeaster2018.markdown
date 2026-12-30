@@ -1,0 +1,59 @@
+---
+layout: post
+title:  "Would You Stop to Help?"
+date:   2018-04-22
+blurb: "On the morning of the London Marathon Kevin takes up Sonia O'Sullivan's question about a runner who falls near the finish. A notice in the Burrow School and the first letter of John lead him to a love shown in truth and action."
+tags: Easter
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[PDF](/assets/pdf/4ofeaster2018.pdf)
+
+4th Sunday of Easter – Year B – 2018
+
+As we gather this morning thousands of competitors are running around the streets of London for this year’s London Marathon. Indeed the winner may well have finished at this stage. A marathon is for each of the runners the climax of a programme of training. Over the last few days, as the race day approaches they will have eased up on the running and will have paid particular attention to diet, getting plenty of carbohydrates, plenty of fluids as well as attending to any niggling injuries.
+
+Then the day comes, you are going well, your time is good, you are on a roll. Suddenly a fellow participant, whom you have never met, falls in front of you. What do you do? Do you stop and help, or do you go on, hoping that someone else will step in and help?
+
+This was the question posed by Sonia O’Sullivan in her column in the sports section of the Irish Times last Thursday. She was reflecting on the finish of the marathon in the recent Commonwealth games. A Scottish runner had been leading the field then, with less that 2 km to go, his race began to fall apart and he stumbled and fell, got up and tried to begin running again and fell to the ground. At that point an Australian runner, the defending champion, ran past and, as Sonia O’Sullivan noted, barely glanced at the fallen runner. Writing as a former high-performance runner, Sonia O’Sullivan laid out the dilemma facing that man. If he stopped, would he be able to begin running again at race speed, would he in fact be able to do anything useful. This was his once in a four year chance to defend his title – and yet she could remember athletes who in the past had stopped to help at some loss to themselves. She finished her piece not sure how she would have reacted, leaving us with the question, ‘What would you have done?’
+
+As I was mulling over that, as I went into the Burrow for the Friday assembly, I found this quotation on the wall of the main corridor, part of an initiative the School is undertaking in promoting ‘Random Acts of Kindness.’
+
+Kindness is a language which the deaf can hear and the blind can see.
+
+As I read those words on the notice board in the School entrance Hall and went home to re –read Sonia O’Sullivan’s article, my mind turned to the passage we read as our Epistle this morning from the 1st Letter of John.
+
+<sup>16</sup>We know love by this, that he laid down his life for us – and we ought to lay down our lives for one another. ……………………..18Little children, let us love, not in word or speech, but in truth and action.
+
+1 John 3:16ff
+
+We know love by this. It is not that Jesus loves us and therefore lays down his life, a love that we can admire from a distance. No, his act of self-giving is an object lesson in love. His action, in and of itself, enables us to see what love is. I will sometimes refer to the words that are used in the original Greek in which this letter would have been written and the significance of the tense of a particular verb. The word we translate as ‘we know’, ἐγνώκαμεν, is in the perfect tense. This means that this is an action of continuing significance not only in the present but also on into the future. His act of self-giving is an object lesson in love for all time, all cultures, all generations.
+
+John goes on, ‘and we ought to lay down our lives for one another’ – apply this object lesson in love, self-giving, self-forgeting love in our dealings with one another. This is where our acknowledgement of Jesus, what he has taught, what he has done moves beyond the mind towards the heart. His love, his object lesson in love begins to change me, change my attitudes, change my priorities. This is conversion; conversion of heart, conversion of life.
+
+So John continues,
+
+<sup>18</sup>Little children, let us love, not in word or speech, but in truth and action.
+
+I suppose this is where that item on the noticeboard in the Burrow spoke to me.
+
+Kindness is a language which the deaf can hear and the blind can see.
+
+Or as St Francis of Assisi put it:
+
+Preach the Gospel at all times – and if necessary use words.
+
+We don’t always get it right – I suppose that is why the honesty of Sonia O’Sullivan’s article struck me this week and the honesty of the question she threw back at us. I go back to that fundamental truth that we are on a journey. This business of responding to the love of the Risen Christ in our midst is unfinished business, a work in progress. Christ is with us on that journey - he knows of what we are made. We offer him ourselves, our strengths and our weaknesses, our faithfulness and our failures. He can and does work through our imperfect response to further his kingdom.
+
+O Jesus, Master-Carpenter of Nazareth,  
+who on the cross through wood and nails hast wrought man's full salvation,  
+wield well Thy tools in this Thy workshop,  
+that we who come to Thee rough-hewn,  
+may be fashioned into a truer beauty and a greater usefulness by Thy hand,  
+who with the Father and the Holy Spirit livest and reignest,  
+one God, world without end.  
+Amen.

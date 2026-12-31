@@ -3,6 +3,7 @@ layout: post
 title:  "Would You Stop to Help?"
 date:   2018-04-22
 blurb: "On the morning of the London Marathon Kevin takes up Sonia O'Sullivan's question about a runner who falls near the finish. A notice in the Burrow School and the first letter of John lead him to a love shown in truth and action."
+og_image: "/assets/img/posts/4ofeaster2018.jpg"
 tags: Easter
 ---    
 <div class="tag-pills">

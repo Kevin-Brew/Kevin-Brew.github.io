@@ -3,6 +3,7 @@ layout: post
 title:  "Funeral of Norman Kelly"
 date:   2018-03-16
 blurb: "Kevin's address for Norman Kelly of Clontarf, remembered with his wife Lily and their children Joanne, Derek and Garry. He takes the climbing rose at the church door and St Paul's image of the seed as signs of life beyond death."
+og_image: "/assets/img/posts/Norman Kelly.jpg"
 tags: Funeral
 ---    
 <div class="tag-pills">

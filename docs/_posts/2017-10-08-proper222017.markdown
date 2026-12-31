@@ -3,6 +3,7 @@ layout: post
 title:  "How Do You Eat an Elephant?"
 date:   2017-10-08
 blurb: "On the last Sunday of worship in the parish hall before returning to St Mary's, Kevin looks back on the long work of repairing the church roof and asks people to keep the closeness, and the singing, they had found together."
+og_image: "/assets/img/posts/proper222017.jpg"
 tags: Proper Special_Occasions
 ---    
 <div class="tag-pills">

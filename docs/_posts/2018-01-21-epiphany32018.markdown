@@ -3,6 +3,7 @@ layout: post
 title:  "There Is a Tide in the Affairs of Men"
 date:   2018-01-21
 blurb: "Kevin sets the time that rolls on, chronos, beside the moment that must be seized, kairos. From Brutus in Julius Caesar he turns to the call of the first disciples, to Disestablishment, and to the choices facing Howth Parish with its roof repaired."
+og_image: "/assets/img/posts/epiphany32018.jpg"
 tags: Epiphany
 ---    
 <div class="tag-pills">

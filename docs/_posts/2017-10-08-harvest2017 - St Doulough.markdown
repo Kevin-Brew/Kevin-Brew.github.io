@@ -3,6 +3,7 @@ layout: post
 title:  "The Edges of the Field"
 date:   2017-10-08
 blurb: "At Harvest Thanksgiving in St Doulagh's, Kevin takes the law in Leviticus that the edges of a field be left for the poor and the stranger, and applies it to our time, our resources and the earth itself."
+og_image: "/assets/img/posts/harvest2017 - St Doulough.jpg"
 tags: Harvest Special_Occasions
 ---    
 <div class="tag-pills">

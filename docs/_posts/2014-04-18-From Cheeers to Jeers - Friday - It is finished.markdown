@@ -18,7 +18,7 @@ From cheers to jeers – Johannine readings
 
 Friday – It is finished
 
-Jesus answered, "You do not know now what I am doing, but later you will understand." John 13.7
+Jesus answered, "You do not know now what I am doing, but later you will understand." John 13:7
 
 Words of Jesus to Peter as Peter resists the idea of Jesus washing his feet. Words that could apply to whole of the story of the Passion. "You do not know now what I am doing, but later you will understand."
 

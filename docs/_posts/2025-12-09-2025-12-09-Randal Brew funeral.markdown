@@ -34,7 +34,7 @@ The words that always stand out for me are: ‘So that what is mortal may be swa
 We come to set the mystery of death in the context of our Christian faith, the faith that Randal embraced as he worshipped here in St Laurence’s. We are approaching Christmas, a season that Randal always loved and really entered into. It is the feast of the Incarnation, Emmanuel, God among us in the person of Jesus Christ. Over the Christmas period here in Church we will hear those lovely words from St John’s Gospel:-
 
 > <sup>4</sup>What has come into being in him was life, and the life was the light of all people. <sup>5</sup>The light shines in the darkness, and the darkness did not overcome it.  
-> <sup>12</sup>But to all who received him, who believed in his name, he gave power to become children of God, <sup>13</sup>who were born, not of blood or of the will of the flesh or of the will of man, but of God. John 1:4,5,12,13
+> <sup>12</sup>But to all who received him, who believed in his name, he gave power to become children of God, <sup>13</sup>who were born, not of blood or of the will of the flesh or of the will of man, but of God. John 1:4–5, 12–13
 
 Darkness has not had the last word in the life of Randal Brew. Sickness, weakness has not had the final say. A light has gone out in our lives. But the light shines on, the light of Christ, risen, ascended, glorified. Our hope and prayer this day is life and peace for Randal in the closer presence of God and his beloved Sandra, free from pain, from weakness.
 

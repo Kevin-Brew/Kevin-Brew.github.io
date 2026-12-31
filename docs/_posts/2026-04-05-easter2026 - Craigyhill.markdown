@@ -39,6 +39,6 @@ Who knows what lies ahead for us in these coming months? There will be those amo
 
 It is about his living, personal presence in the world of today. May we be able to say with Paul:
 
-I am convinced that neither death, nor life, nor angels, nor rulers, nor things present, nor things to come, nor powers, nor height, nor depth, nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord. Rom 8:38-9
+I am convinced that neither death, nor life, nor angels, nor rulers, nor things present, nor things to come, nor powers, nor height, nor depth, nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord. Romans 8:38–39
 
 Just as on Friday night we knew the reality of his death and suffering, so may our hearts this Easter Day hear his words of forgiveness, of hope and of peace.

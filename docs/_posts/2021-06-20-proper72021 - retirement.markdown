@@ -26,7 +26,7 @@ I have vivid memories of the Service on New Year’s Eve. The Church was packed 
 > kindness, holiness of spirit, genuine love, truthful speech, and the
 > power of God; ... We are treated as impostors, and yet are true;
 > ... as sorrowful, yet always rejoicing; as poor, yet making many
-> rich;. 2 Cor 4-10
+> rich;. 2 Corinthians 6:4–10
 
 This passage speaks of a resilience in the life and faith of the early Church. We are reminded that in the face of trenchant opposition, the early Church remained faithful, continued to bear witness. During those few days in Budapest, and subsequently talking with Christians from Eastern Europe in Taize itself, I heard of examples of resilience, of people seeing Secret Police parked outside the Church from time to time, watching people going into Church, aware that jobs could be on the line.
 

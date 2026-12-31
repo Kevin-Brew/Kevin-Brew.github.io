@@ -25,7 +25,7 @@ One such trip was to Auschwitz-Birkenau. Situated just over an hour’s journey 
 > never will I forsake you."
 > So we say with confidence,
 > "The Lord is my helper; I will not be afraid.
-> What can man do to me?"' (Hebrews 13)
+> What can man do to me?"' (Hebrews 13:5–6)
 
 Those words kept recurring in my mind as I listened to our tour guide speak of the horror of Auschwitz and the other death camps in which 6 million Jews (one third of all European Jewry), millions of Poles (both Jew and Gentile) as well as countless Slavs, handicapped, resistance fighters and others were disposed of on an industrial scale.
 

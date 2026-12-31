@@ -24,7 +24,7 @@ The point I am coming to here is that, whatever value the world may place upon u
 
 We each have a value in the sight of God. We read in Matthew's Gospel:
 
-> 29 Are not two sparrows sold for a penny? Yet not one of them will fall to the ground apart from your Father. 30 And even the hairs of your head are all counted. 31 So do not be afraid; you are of more value than many sparrows. Matt 10:29-31
+> 29 Are not two sparrows sold for a penny? Yet not one of them will fall to the ground apart from your Father. 30 And even the hairs of your head are all counted. 31 So do not be afraid; you are of more value than many sparrows. Matthew 10:29–31
 
 For each one of us is made in God's image, each one of us carries something of the divine, each one of us is one for whom Christ died. Each one of us has a dignity before God.
 

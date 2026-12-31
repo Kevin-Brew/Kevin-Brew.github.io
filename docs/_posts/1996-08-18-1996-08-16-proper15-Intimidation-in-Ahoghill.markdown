@@ -20,7 +20,7 @@ Earlier in the week, I was talking to a Protestant business in Portglenone. He h
 
 On the Sunday after the Twelfth, as I reflected on the mayhem of the previous week, I maintained that Satan had stalked the streets of our Province. My experiences this week have graphically underlined the truth of that for me. Evil is at work on the streets of our own villages, working through small criminal elements on both sides of the divide, who would drag us all back into the mayhem of the past.
 
-> "Brethren, be sober, be vigilant, because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour; whom resist, steadfast in the faith." - 1 Peter 5:8
+> "Brethren, be sober, be vigilant, because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour; whom resist, steadfast in the faith." - 1 Peter 5:8–9
 
 As I say this, I fully realise that there are deep seated fears within our community, people feel that the identity and ethos of the community are threatened. But we do no service to ourselves or the God we profess to serve if we go down the path of deepening strife and division. We must always be aware that evil can work in subtle ways - taking that which is good and honourable and perverting it. Loyalty to the crown can be perverted into the mentality that would intimidate police and their families out of Ahoghill. Those who purport to defend their communities by the same token engage in the intimidation of those who dare to stand up to them.
 

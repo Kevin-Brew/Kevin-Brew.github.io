@@ -1,0 +1,42 @@
+---
+layout: post
+title:  "Going Off Message"
+date:   2016-08-14
+blurb: "With Donald Trump's campaign in the news, Kevin considers a Gospel reading in which Jesus himself seems to go off message. He argues that a faithful Church must sometimes say what is unpopular, but without arrogance."
+tags: Proper Special_Occasions
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[Original PDF](/assets/pdf/proper152016.pdf)
+
+PROPER 15 – Year C – 2016 – Trinity 15
+
+One of the things that is making the news on television and the papers interesting at the moment is watching what Donald Trump, the Republican candidate for the US Presidency, is going to say next. One thing you have to say for him is that you know what he thinks and he is not afraid to say it.
+
+The trouble with someone like him is that he must be a nightmare for the PR people in the Republican Party. There is a term often used by PR people in a situation like this – they will refer to their candidate going ‘off message’ and they will revert to ‘damage control’ as they explain to the media that the candidate has been misinterpreted, or that he/she is being quoted out of context, that what was being said was part of a much bigger and more rounded picture. But the sentiment behind it all in the PR room is, ‘Oh why did he/she have to say that? How do we get this person back under control?’
+
+These thoughts came to my mind as I read out Gospel reading this morning. as we read of Jesus speaking in very forthright terms such as:
+
+<sup>51</sup>Do you think that I have come to bring peace to the earth? No, I tell you, but rather division! Luke 12:51
+
+and talk of families being divided.
+
+It is one of those Gospel readings where I find myself thinking, ‘Lord, I really wish you hadn’t said that.’ It hardly fits in with the ‘gentle Jesus, meek and mild’ that we sing about in the children’s hymns.
+
+So what are we to make of these uncomfortable words of Jesus that are in a passage set to be read at public worship?
+
+Rather than tackle that question head on I just want to share a not unrelated memory. As I reflected on our Gospel reading my mind went back to a meeting of the Ballymena Clerical in 1997. Around that time we had invited various political leaders to talk to our group. At one particular meeting we met with David Allderdyce, then leader of the Alliance Party, who had been brought up in a Presbyterian Manse in Ballymena. In the face of some hostility he had, on the previous day, held his first meeting with Gerry Adams, the leader of Sinn Fein. He explained that he had always said he would not meet Gerry Adams until the IRA declared a ceasefire. The ceasefire had held for over three months, so he had agreed to meet with Gerry Adams. He then went on to talk of his hopes for a developing peace in Northern Ireland. We asked him what role he saw for the Churches in Northern Ireland. I will never forget his reply. ‘Too often in the past,’ he said, ‘the churches had acted as chaplains to the tribes rather than as prophets declaring the sometimes uncomfortable, often unpopular, ‘Thus says the Lord.’’
+
+The sometimes uncomfortable, often unpopular, ‘Thus says the Lord.’ – is this where we begin to get a handle on what Jesus is saying in his difficult words. Jesus teaching is often inspiring, frequently comforting but on occasions it is unashamedly challenging. His commands to forgive, to welcome the outsider, to take a stand on issues of justice, on morality can seem hard, can be hard. That can put us at odds with people we love and respect; with friends, with people in power.
+
+This can happen at a number of levels. It can be in the School playground – do we stand by the one being bullied or do we just quietly stay in the background? In the face of prejudice be it on the basis of gender, race, class, sexual orientation do we just stay quiet, or do we speak up? For fear of being branded as ‘narrow minded’ it is all too easy to fall in with the crowd on issues of morality.
+
+To go back to the language of the PR man – we can very easily find ourselves going ‘Off Message’. For the sake of the quiet life, for the sake of not being out on a limb, for the sake of not wanting to be seen as different, we stay quiet, we go with the crowd.
+
+Just after I came here I recall one of you saying to me, ‘If we are not different then we are irrelevant.’ Sometimes our faith, our discipleship is going to find us out on a limb and, yes, divided from those we trust, admire, those we love. That does not mean we are called to be arrogant, it does not mean we have to be rude or antagonistic. We are simply called to be faithful, faithful to Christ, faithful to ourselves. A number of years ago there was a practice among many young Christians to wear a wristband, with WWJD – which stands for ‘What would Jesus do?’ The idea behind it was very simple; if you found yourself in a situation where you were not sure what was the right step to take, the inscription would serve as a simple reminder to reflect, to pray.
+
+Our faithfulness can serve as an encouragement to others to be faithful. May the Christ who calls us, enable us to be faithful to our calling, that his name may be glorified and his Kingdom advanced.

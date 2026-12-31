@@ -1,0 +1,40 @@
+---
+layout: post
+title:  "The Sunday After the Referendum"
+date:   2018-05-27
+blurb: "Preached on Trinity Sunday, days after Ireland voted on the 8th Amendment. Kevin speaks to parishioners who voted on both sides, asks for care for women in crisis, and calls for less shouting outdoors and more listening indoors."
+tags: Crucial_Events Proper Special_Occasions
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[PDF](/assets/pdf/trinity2018.pdf)
+
+TRINITY SUNDAY – Year B – 2018
+
+Sunday after the Abortion Referendum
+
+It’s funny how things come back to you over the years. I remember one Sunday morning in the Vestry in St Stephen’s. There had been a General Election earlier in the week and the result had been announced the previous day. Dr Poyntz, then Vicar of St Ann’s and St Stephen’s, remarked with a grin, ‘Well, Kevin, I suppose we had better pray for this government that God in his wisdom has decided to give us!’
+
+I wrote this sermon earlier in the week as the day of the Referendum was approaching. By now the result will be known. We have each Sunday brought the referendum before God in prayer and prayed for ourselves as voters. I know from speaking to a number of you in private that some of you have voted for repeal and some have voted to retain the 8th amendment. All have seen his as an issue of major significance. For some the issues were clear cut, for others there was more agonising. As I said last Sunday, we could vote Yes or No with equal integrity.
+
+The result is now known. For some this is a result that is long overdue. For others this represents a serious mistake that the country will come to regret. There will be people here today in both of these camps. But the result is what it is. To paraphrase what Dr Poyntz said:
+
+‘I suppose that we had better pray over this result that God in his wisdom has decided to give us’
+
+Now that the result is known, the whole of society must work through the issues that are raised by this momentous decision. Abortion is not and must never be a matter of no consequence. I was very struck by an article by Nell McCafferty, one of the early Irish feminists, in the Irish Times early on in the debate. Decrying the strident tone of some on both sides of the debate and recalling conversations with her own mother in the lead up to the vote in 1983, she said that as a society, we needed to do less shouting outdoors at one another and more listening indoors to each other. Describing herself as a reluctant ‘Yes’, she wrote of the need, whatever the result, of celebrating the miracle of human fertility.
+
+Whatever the result, it is vital that those women who go down the route of abortion do not feel isolated from community, from continuing medical care. Those who choose to keep their child must know that they have the support of the community (whatever the circumstances of conception), that promises made in 1983 of supports to be given to those who choose to keep heir children are finally honoured.
+
+After the Marriage Equality Referendum, it was recognised that Ireland had taken a major step. Ireland, we are told, had shown itself to be a more open, more compassionate, more understanding of people in their differences. The period following on from this Referendum will be a real test of how true this is. Whatever the result there will have to be changes in how we respond to women in crisis. We will have to move away from criminalising women as they face decisions that are agonising enough. I go back to that comment of Nell McCafferty in her article in the Irish Times when she said that as a society, we needed to do less shouting outdoors at one another and more listening indoors to each other. We need to move away from the sound bite shouted across the road at someone and enter into that more reasoned, nuanced argument that these complex issues demand.
+
+A huge responsibility will fall on those elected to serve in Dail Eireann in the drafting of legislation that will ensure a just and compassionate approach to those at a very vulnerable stage in their lives; and one that is consonant with an honouring of the dignity of all human life. A huge responsibility will then fall on those in the medical profession as they work through any subsequent legislation in the complexity of clinical practice. Those with profound issues of conscience must not be put at a disadvantage in their professional life – that in itself is a working out of a new Ireland respecting people in their difference.
+
+Just prior to announcing the result of the vote in General Synod on the ordination of women to the priesthood and to the episcopate the then Primate Archbishop Eames insisted that their be no cheers of shouts of shame. Rather he said he wanted a period of silent prayer; that those who welcomed the result would seek to understand the disappointment of those who disagreed; and that those who were disappointed by the result would seek to understand the joy of those who welcomed it.
+
+With that in mind, we could do worse than follow my paraphrasing of the words of Dr Samuel Poyntz spoken in the Vestry of St Stephen’s Church:
+
+‘I suppose that we had better pray over this result that God in his wisdom has decided to give us’

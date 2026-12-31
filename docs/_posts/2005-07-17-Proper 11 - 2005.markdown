@@ -1,0 +1,54 @@
+---
+layout: post
+title:  "This Is None Other Than the House of God"
+date:   2005-07-17
+blurb: "The Church keeps careful registers, but none of them records the moment someone meets God. Kevin takes Jacob's dream at Bethel, a visit to the prayer room at L'Arche in Baldoyle and the words said at the communion rail as places where heaven and earth meet."
+tags: Proper Special_Occasions
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[PDF](/assets/pdf/Proper 11 - 2005.pdf)
+
+Proper 11 – 2005 – year A – Morning Service
+
+Trinity 8 – Service of Holy Communion
+
+The Church is a great organisation for keeping records. When this service is over we will write in the Preacher’s Book the names of those who conducted the Service, the numbers present and the number of communicants. Whenever a Baptism is conducted, we write in the name and date of birth of the child, the parents’ names, address and occupation. On the occasion of a wedding, the details of the couple, their respective parents, the witnesses are all recorded. Funerals and confirmations are similarly recorded in the appropriate registers. Every meeting of the Select Vestry is minuted, who was there, who could not be there along with details of all decisions that were reached.
+
+The registers and other books provide a detailed insight into the life and history of any Parish. But as a former Dean of Kildare, the late Dean Alfred Buchanan once remarked; these books do not provide the whole story of a worshipping community. There is no record of the person who came into a church with an anxiety concerning themselves or a loved one on their mind and went away relieved; no mention of the person who came with a burden of guilt or regret and went home with an experience of forgiveness.
+
+I suppose what we are talking about here are experiences of encounter with God that are impossible to quantify or classify but are life enhancing, life changing in themselves. This morning we are continuing in our reading from the Book Genesis of the Jacob story. The preceding chapter gives the account of Jacob obtaining his father Isaac’s blessing that should by right have gone to Esau by deceit. Esau is furious, comforted only by the thought that when his father is dead he can kill his brother. In the passage that we read this morning, Jacob is on his way to Haran, the place of his ancestors, sent there by his father Isaac to seek a bride from among his own people.
+
+The Jacob story, as I remarked last week, is a very human one – a tale of deceit and of intrigue, a tale also of devotion to his beloved Rachel – all the makings of a good soap. But periodically God breaks through to reaffirm promise, the reaffirm call. And that, we are told, was Jacob’s experience as he slept one night on his way to Haran. He awakens from his dream with the conviction:
+
+“Surely the Lord is in this place and I was not aware of it …. This is none other than the house of God, this is the gate of heaven.”
+
+This theme of God breaking through, the unexpected presence of God is brought out in our psalm, Ps 139; God as one who is with me, God knowing me, my innermost thoughts and fears. As the hymn of our childhood reminds us; “God is always near me”.
+
+God breaks through but God never imposes himself – there has to be an openness on our part. I think it important that, in the midst of our increasingly busy and hectic lives, in the face of growing materialism that affects us all, we provide space within our lives for moments of encounter, moments of meeting. Those spaces will be different for each one of us – what works for some one working 9 to 5 will not work for the mother of a young child and vice versa. There are particular places, particular times that suit our particular lifestyle.
+
+The other day I dropped in on the L’Arche Community on the Baldoyle Road. One of the disabled residents showed me around the house. The first room he took me to was the prayer room. One of the able bodied helpers saw this and said to me afterwards; “They always take the visitor to the prayer room before they show them anywhere else.” An instinctive recognition of the importance of space before God.
+
+Picking up the imagery of our Old Testament Lesson, this space is where heaven and earth intersect, the place where I come before God in all my vulnerability. God meets us, like Jacob, in all our strengths and weakness, all our virtue and unworthiness. Into this space we bring all the issues we are faced with in our daily life. The late Canon Billy Wynne once remarked to me that he increasingly saw prayer in terms of thinking things through before God.
+
+It is within this context of meeting with God, that I have come to find the communion service so special over the years. At the communion rails the core of the Gospel is proclaimed in very personal terms.
+
+‘Draw near with faith.
+
+Receive the body of our Lord Jesus Christ which he gave for you,
+
+and his blood which he shed for you.
+
+Remember that he died for you
+
+and feed on him in your hearts with thanksgiving.’
+
+The body of Christ keep you in eternal life.
+
+The blood of Christ keep you in eternal life.
+
+We go out from our place of meeting renewed in our faith and hope before God, to live and work to his honour and glory.

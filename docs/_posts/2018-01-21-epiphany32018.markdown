@@ -1,0 +1,72 @@
+---
+layout: post
+title:  "There Is a Tide in the Affairs of Men"
+date:   2018-01-21
+blurb: "Kevin sets the time that rolls on, chronos, beside the moment that must be seized, kairos. From Brutus in Julius Caesar he turns to the call of the first disciples, to Disestablishment, and to the choices facing Howth Parish with its roof repaired."
+og_image: "/assets/img/posts/epiphany32018.jpg"
+tags: Epiphany
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[PDF](/assets/pdf/epiphany32018.pdf)
+
+3rd Sunday of Epiphany – Year B – 2018
+
+‘The time is fulfilled, and the Kingdom of God has come near.’ Mark 1:15
+
+Time – our life is governed by time. We have schedules, deadlines. We say I don’t have time to do this. I don’t have time to spend with the family I would like, I find it hard to find time just for myself That verse from the Hymn ‘O God our help in ages past’ would seem to sum up our plight:
+
+Time, like an ever-rolling stream,
+
+Bears all its sons away;
+
+They fly forgotten, as a dream
+
+Dies at the opening day.
+
+I want to set against that, words of Brutus in Shakespeare’s play ‘Julius Caesar’. Following the assassination of Julius Caesar, Rome is on the edge of a full blown civil war. Brutus and Cassius are discussing tactics in the forthcoming conflict with Octavian and Mark Anthony. Cassius is arguing for caution, take time to consolidate; Brutus sees the dangers in allowing their opponents to grow in strength. He says:
+
+“There is a tide in the affairs of men Which, taken at the flood, leads on to fortune; Omitted, all the voyage of their life Is bound in shallows and in miseries. On such a full sea are we now afloat; And we must take the current when it serves, Or lose our ventures.”
+
+Here we are talking about particular time, opportunity time – times that must be grasped, times that must be responded to, that must be let slip. So we have these two particular categories of time - there is that time that flows ‘like an ever-rolling stream’ or there is that time ‘which taken at the flood leads on to fortune.’
+
+We have a single word time which covers both. In Greek, those two types of time are covered by quite distinct words with different meanings, different nuances.
+
+The ever running stream is covered by the word chronos. Whereas particular time, opportunity time is covered by the word kairos. It is this latter word that is found in our Gospel reading this morning. We are embarking on a series of readings from Mark’s Gospel. Mark has no interest in the birth of Jesus. His story starts with the ministry of John the Baptist, his Baptism of Jesus. Jesus comes out of the temptations in the desert quite literally on a mission, declaring ‘The time (the kairos) has been fulfilled, the Kingdom of God has come near.’
+
+Mark is painting a picture of particular people, particular circumstances coming together in a moment of particular opportunity. We have John the Baptist, we have Jesus, we have Simon, Andrew, James and John – all in this particular place and time. As we read today, Simon, Andrew, James and John responded and their lives were never the same. Things began to happen in their lives, in the life of the world as that small imperfect community began to form, to take shape in the life and ministry of Jesus.
+
+And we are part of that continuing story. We are called in our own lives to make our own particular response to that call of Jesus on our lives. In the Services of Baptism and Confirmation we are reminded:
+
+In Baptism, God calls us from darkness to his marvellous light. To follow Christ means dying to sin and rising to new life with him.
+
+Dying to sin and rising to new life: there will be moments of particular commitment along that journey. There are those milestones in life. Our confirmation, the baptism of our own children and godchildren are opportunities to take stock and reflect. There may be times of crisis, times of vulnerability. We may, in the busyness of what we call ‘real life’, have lost sight of the Christ who calls, who invites us to follow him. We discover that he who calls us, he who invites us is still there.
+
+Of course not just individuals but also communities experience times of challenge, particular points in their history, a coming together of challenges and circumstances, of people. The future course of the Church has been decided by how Christian communities have reacted to these. Down through the years the Church has faced these moments of choice. In the very early life of the Church, the Church had to decide did it move out of its Jewish environment and out into the Gentile world. There were those who were convinced that this was the call that God had placed on the Church. There were others for whom this was a step too far, a betrayal. On this occasion the Church rose to the challenge and the Gospel quickly moved out across the whole Roman Empire.
+
+Back in the 1860’s our own Church faced a period of great uncertainty with the passage of the Act of Disestablishment of the Church of Ireland. As a consequence of this we moved from a situation of wealth and privilege as the Established Church – many saw this as the death knell of our Church. Others saw this as a moment of great opportunity and the Church of Ireland emerged stronger and more confident as a Church, incorporating patterns of lay involvement that were quite revolutionary for its day.
+
+I would see these, the movement of the Church out into the Gentile world, the Disestablishment of the Church of Ireland as Kairos moments, moments in time of great significance, moments in which opportunities were grasped and the Church grew in quite unexpected ways.
+
+Back in February 1979, shortly after my ordination, the Priorities Committee of the Church of Ireland under the chairmanship of the Bishop of Derry, Dr Robin Eames, presented its report ‘First of All’ Over these last few days, I have found myself re-reading it.
+
+The Preface begins: The first priority of the Church of Ireland is spiritual – not material. The history of our Church is an inspiration – not a burden. It then went on to enumerate a number of attitudes we must bring to witness in this rapidly changing world in which we are called to witness.
+
+- A willingness to face up to problems as opportunities for the expansion of our work
+- A willingness to question traditional ways of doing things.
+- A willingness to change traditional methods of organisation where such methods no longer measure up to current demands.
+- A new sense of dependence on the spiritual nature of our calling.
+- A new recognition that advance and involvement are required rather than containment and retreat.
+- A new awareness that God has a purpose for the Church of Ireland.
+
+In many ways the Church of Ireland has still to fully respond to this report – that in many ways it represented a Kairos opportunity that has not been fully grasped. I have always thought that these headings give a very valuable framework for reflection on Parish life.
+
+We stand at a particular point in the history of our own Parish. On the one hand we have experienced a steady decline in our attendances over the last number of years. Having laboured for the last number of years under the shadow of the roof and what was going to be involved in fixing it, we now find ourselves having fixed it, in the process facing a much bigger bill that anticipated, with a new feeling of confidence and purpose. This comes at a time when we face the prospect of new developments on our doorstep. This, I believe, represents a Kairos opportunity. I am inviting people to begin to dream dreams of what might be possible and then, having secured the external fabric of this Church for future generations, we dedicate ourselves to building a community to witness in this place long after we are gone.
+
+I will leave you with that speech of Brutus in ‘Julius Caesar’
+
+“There is a tide in the affairs of men Which, taken at the flood, leads on to fortune; Omitted, all the voyage of their life Is bound in shallows and in miseries. On such a full sea are we now afloat; And we must take the current when it serves, Or lose our ventures.”

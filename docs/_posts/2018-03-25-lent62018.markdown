@@ -1,0 +1,59 @@
+---
+layout: post
+title:  "Receive the Sign of the Cross"
+date:   2018-03-25
+blurb: "On Palm Sunday, with a baptism and Holy Communion in the one service, Kevin explains why Holy Week and Easter have always been at the heart of his faith, and how both sacraments are rooted in the death and resurrection of Jesus."
+tags: Lent
+---    
+<div class="tag-pills">
+  {% for tag in page.tags %}
+    {% capture tag_name %}{{ tag }}{% endcapture %}
+    <a href="{{ site.baseurl }}/tag/{{ tag_name }}" class="tag-pill">{{ tag_name }}</a>
+  {% endfor %}
+</div>
+[PDF](/assets/pdf/lent62018.pdf)
+
+Lent 6 – PALM SUNDAY – year B – 2018
+
+People will often ask me what my favourite time in the Church year is. Some people I know will focus on Christmas – in the depths and darkness of winter, we celebrate him who was born to be the light of the world – the light shines in the darkness and the darkness has never overcome it. It is a time when, in the midst of our plenty, we are encouraged to think of those in need. Others love Harvest. This is of course of particular significance for the farming community, a time to celebrate the fruitfulness. It is a time to acknowledge God’s faithfulness to his promise, that, (in the words of one lady after what had been a difficult harvest during my time in Mountmellick) while the earth remains, seedtime and harvest will not fail. It is a time for the rest of us to celebrate the beauty, the sheer wonder, of God’s creation.
+
+For me, this time of year, the time of Holy Week and Easter, has always been at the heart of my faith, my often haphazard journey of faith. It comes at a time of year the darkness and cold of winter is being replaced by the warmth of spring. All around us there are signs of new life in the garden, in the hedgerows, in the world at large. With its links to the Jewish festival of Passover, with its themes of redemption, of new beginnings, our recalling of the death and resurrection of Jesus is set within the context of God’s commitment of love to this world, this humanity that he has made. God so loved the world that he gave his Son that all who believe in him might have eternal life.
+
+God loves, God gives, utterly and without reservation and we are called to make our own response of love.
+
+This morning, as we stand at the start of Holy Week, we are celebrating the two Gospel Sacraments of our Church, the Sacrament of Baptism, the Sacrament of Holy Communion. Each of these given by Christ, each of these rooted in those events that lie at the heart of our faith, the death and resurrection of Jesus. As we celebrate these sacraments we are invited into a reflection on our own response of faith in our daily living.
+
+After Beau’s parents and godparents have made the promises of Baptism, I will say to Beau, ‘Receive the sign of the Cross’. I just want to set that in the context of words of Jesus to his disciples as given to us by St Matthew
+
+Then Jesus told his disciples, “If any want to become my followers, let them deny themselves and take up their cross and follow me. Matt 16:24
+
+Receive the sign of the Cross – take up your cross. You will have often heard me quote the words of Michael Ramsey, who was Archbishop of Canterbury when I first started out on the path of faith, when he said he saw the whole of his Christian life as lived out in response to his Baptism. God has done his all in the life, death and resurrection of Jesus – it is for us to pick it up and run with it.
+
+Then when we come to the Holy Communion. In the prayer over the bread and wine we recall the Last Supper, we recall his passion and death as we confess:
+
+dying you destroyed our death,
+
+rising, you restored our life,
+
+Lord Jesus, come in glory.
+
+Then come the words of invitation to receive the bread and the wine:
+
+Draw near with faith.  
+Receive the body of our Lord Jesus Christ which he gave for you,  
+and his blood which he shed for you.  
+Remember that he died for you,  
+and feed on him in your hearts by faith with thanksgiving.
+
+As we receive, we hear the words, ‘The Body of Christ keep you in eternal life. The Blood of Christ keep you in eternal life’ As I often say, at the communion rails the very heart of the Gospel is declared to us individually. ‘The Body of Christ keep you in eternal life.’
+
+Then as we prepare to go back out into the world to live out our faith in whatever situation God has placed us we will declare:
+
+Almighty God,  
+we thank you for feeding us  
+with the spiritual food  
+of the body and blood of your Son Jesus Christ.  
+Through him we offer you our souls and bodies  
+to be a living sacrifice.  
+Send us out in the power of your Spirit  
+to live and work to your praise and glory. Amen.

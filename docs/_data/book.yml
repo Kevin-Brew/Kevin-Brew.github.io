@@ -1,0 +1,9 @@
+# The book panel at the foot of every sermon page.
+# It stays hidden until buy_url holds a full address starting with https://
+# To switch it on, paste the Amazon link between the quotes.
+buy_url: ""
+
+title: "Remembering Who We Are"
+subtitle: "A collection of sermons from Canon Kevin Brew"
+button: "Buy on Amazon"
+cover: "/assets/img/book/remembering-who-we-are.jpg"

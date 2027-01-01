@@ -92,3 +92,61 @@ h3 {
     background-color: #dedefa;
     color: grey;
 }
+
+/* The book panel at the foot of each sermon (_includes/book-panel.html) */
+.book-panel {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    clear: both;
+    margin: 40px 0 30px;
+    padding: 20px;
+    background-color: #faf3e4;
+    border-radius: 5px;
+}
+
+.book-panel-cover {
+    flex: 0 0 130px;
+}
+
+.book-panel-cover img {
+    display: block;
+    width: 100%;
+    border-radius: 2px;
+    box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25);
+}
+
+.book-panel-text p {
+    margin-bottom: 12px;
+}
+
+.book-panel-text .book-panel-title {
+    margin-bottom: 4px;
+    font-size: 1.4em;
+    font-weight: bold;
+    line-height: 1.25;
+}
+
+.book-panel-button,
+.book-panel-button:hover {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #3b2a20;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.book-panel-button:hover {
+    background-color: #5a4334;
+}
+
+@media (max-width: 480px) {
+    .book-panel {
+        gap: 16px;
+        padding: 16px;
+    }
+
+    .book-panel-cover {
+        flex-basis: 96px;
+    }
+}

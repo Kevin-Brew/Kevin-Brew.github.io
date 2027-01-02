@@ -16,7 +16,7 @@ tags: Proper Special_Occasions
 
 July 14th 1996 – Proper 10 – Year A – Sunday after Drumcree
 
-'As he approached Jerusalem and saw the city, he wept over it and said, "if you, even you, had only known on this day what would bring you peace - but now it is hidden from your eyes."' Luke 19.41
+'As he approached Jerusalem and saw the city, he wept over it and said, "if you, even you, had only known on this day what would bring you peace - but now it is hidden from your eyes."' Luke 19:41–42
 
 This has been a truly awful week in the history of Northern Ireland. I don't think anyone could walk through the village of Ahoghill, or parts of Ballymena or look at scenes on a television screen without a deep sense of despondency and perhaps despair. David Irvine got it about right when he said there were no winners this week - we were all losers.
 

@@ -23,7 +23,7 @@ The light of the candle is also a symbol of hope. Again much of our recent exper
 > nor powers, nor things present, nor things to come,
 > nor height, nor depth, nor anything else in all creation,
 > will be able to separate us from the love of God in Christ Jesus our Lord.
-> Romans 8: 38,39
+> Romans 8:38–39
 
 Nothing will be able to separate us.
 

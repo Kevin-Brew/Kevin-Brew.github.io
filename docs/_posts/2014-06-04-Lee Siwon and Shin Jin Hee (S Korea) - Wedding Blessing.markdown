@@ -29,13 +29,13 @@ In our reading from Paul’s letter to the Colossians, Paul talks about clothing
 
 These characteristics of compassion, of kindness, of humility should be as obvious as the clothes we wear – as we care for one another, defer to one another, forgive one another. He goes on
 
-> Above all, clothe yourselves with love, which binds everything together in perfect harmony. Col 3:14
+> Above all, clothe yourselves with love, which binds everything together in perfect harmony. Colossians 3:14
 
 Let the peace of Christ rule in your hearts, let the word of Christ dwell in you richly. Clothe yourselves with love – Christ centred, Christ like love.
 
 Paul talks more of the nature of this Christ centred, Christ like love that we are to show to one another in the first of his letters to the Church at Corinth.
 
-> Love is patient; love is kind; love is not envious or boastful or arrogant or rude. It does not insist on its own way; it is not irritable or resentful; it does not rejoice in wrongdoing, but rejoices in the truth. It bears all things, believes all things, hopes all things, endures all things. ! Cor 13:4-7
+> Love is patient; love is kind; love is not envious or boastful or arrogant or rude. It does not insist on its own way; it is not irritable or resentful; it does not rejoice in wrongdoing, but rejoices in the truth. It bears all things, believes all things, hopes all things, endures all things. 1 Corinthians 13:4–7
 
 As I read that I often think back to a young woman who was married in Ahoghill when I was there. She told me one time that when she was annoyed she used to go to her room and read this passage – Love is PATIENT, love is KIND.
 

@@ -21,17 +21,17 @@ You are here today with your own memories of Jack that will speak far more eloqu
 How did Jack see himself? In the chat in the apartment on Monday morning after Jack had died someone recalled that someone in the past had told Jack he was a ‘holy heteroclite’. Jack grinned and said he quite liked that. A heteroclite – a person who is slightly out of the ordinary, slightly hard to define, who is not amenable to labels that people might seek to put on them.
 
 > 'Each of you says, "I belong to Paul," or "I belong to Apollos," or "I belong to Cephas," or "I belong to Christ." 13 Has Christ been divided? Was Paul crucified for you? Or were you baptized in the name of Paul?'
-1 Cor 1:12,13
+1 Corinthians 1:12–13
 
 Paul goes on to shift the focus onto the Christ who found him on the Damascus Road and whom he was to serve for the rest of his life.
 
-> 'For when one says, "I belong to Paul," and another, "I belong to Apollos," are you not merely human? 5 What then is Apollos? What is Paul? Servants through whom you came to believe, as the Lord assigned to each.' 1 Cor 3:4
+> 'For when one says, "I belong to Paul," and another, "I belong to Apollos," are you not merely human? 5 What then is Apollos? What is Paul? Servants through whom you came to believe, as the Lord assigned to each.' 1 Corinthians 3:4–5
 
 Servants though whom you came to believe. I think that would be at the heart of how Jack would have seen himself. Maybe the greatest tribute we can pay to Jack is to reflect on the faith that inspired him, that he shared so faithfully that we experienced in him and through him as husband, as father, grandfather, teacher, chaplain, priest, mentor and friend.
 
 The family have reflected carefully on the passages to be read at this funeral service. As I read over them a number of thoughts about life, about faith, about hope come to mind. Life, faith, the life of faith is about learning – my understanding is always partial, always imperfect. So those words from Paul’s letter to Philippi strike a chord with me.
 
-> 'Not that I have already obtained this or have already reached the goal; but I press on to make it my own, because Christ Jesus has made me his own.' Phil 3:12
+> 'Not that I have already obtained this or have already reached the goal; but I press on to make it my own, because Christ Jesus has made me his own.' Philippians 3:12
 
 Whenever I read these words I have a picture of Christ ahead of me, leading me on, drawing me into a deeper understanding of his love and his purpose. Jack the teacher, the priest always open to new understanding, new insights.
 
@@ -45,7 +45,7 @@ Peace, peace with himself, peace with God was certainly something that will char
 
 The last few months cannot have been easy for Jack, for Trish, for the whole family, as they walked this hard path with him, loving and cherishing him along the way. It is hard watching one you love, one who had been so active, so full of life, decline. Paul talks of this mortality very naturally in his second letter to the Corinthians and then goes on to speak of the hope that we have in Christ of life, resurrection life, eternal life. He writes
 
-> 'So we do not lose heart. Even though our outer nature is wasting away, our inner nature is being renewed day by day. 17 For this slight momentary affliction is preparing us for an eternal weight of glory beyond all measure, 4 For while we are still in this tent, we groan under our burden, because we wish not to be unclothed but to be further clothed, so that what is mortal may be swallowed up by life. 5 He who has prepared us for this very thing is God, who has given us the Spirit as a guarantee.' 2 Cor 4:16ff, 5:4ff
+> 'So we do not lose heart. Even though our outer nature is wasting away, our inner nature is being renewed day by day. 17 For this slight momentary affliction is preparing us for an eternal weight of glory beyond all measure, 4 For while we are still in this tent, we groan under our burden, because we wish not to be unclothed but to be further clothed, so that what is mortal may be swallowed up by life. 5 He who has prepared us for this very thing is God, who has given us the Spirit as a guarantee.' 2 Corinthians 4:16–17, 5:4–5
 
 'So that what is mortal may be swallowed up by life.’ That is our hope this day for Jack Heaslip, husband, father, grandfather, brother, teacher, priest, mentor, dear friend to so many people. All the frailty of this last while, the frustrations even Jack must have felt, along with all the limitations that just go with being human, swallowed up by life in the closer presence of the God and Father of our Lord Jesus Christ.
 

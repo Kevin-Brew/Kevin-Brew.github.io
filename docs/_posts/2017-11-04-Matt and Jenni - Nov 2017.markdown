@@ -36,10 +36,10 @@ A great deal of thought and preparation has gone into this day. The very decisio
 
 Clothes are very personal - they say a lot about how we see ourselves, about how we want other people to see us - they express something of our nature, our personality. A reserved person, for example, is unlikely to appear in bright colours.
 
-St Paul, writing to the Colossians, talks of clothes that suit their new found faith in Christ; and so he talks of our spiritual clothing as he tells us to "clothe ourselves with compassion, kindness, humility, meekness and patience ........ forgiving each other just as the Lord forgave you." Then he says, "Clothe yourselves with love, which binds everything together in perfect harmony ...." (Col 3)
+St Paul, writing to the Colossians, talks of clothes that suit their new found faith in Christ; and so he talks of our spiritual clothing as he tells us to "clothe ourselves with compassion, kindness, humility, meekness and patience ........ forgiving each other just as the Lord forgave you." Then he says, "Clothe yourselves with love, which binds everything together in perfect harmony ...." (Colossians 3:12–14)
 
 Paul teases out the meaning of this Christ like love that we are to have for one another in the portion we read from his 1st Letter to the Corinthians. This is a love that goes to the very heart of day to day relationships.
 
-Love is patient; love is kind; love is not envious or boastful or arrogant 5 or rude. It does not insist on its own way; it is not irritable or resentful; 6 it does not rejoice in wrongdoing, but rejoices in the truth. 7 It bears all things, believes all things, hopes all things, endures all things. 1 Cor 13:4-7
+Love is patient; love is kind; love is not envious or boastful or arrogant 5 or rude. It does not insist on its own way; it is not irritable or resentful; 6 it does not rejoice in wrongdoing, but rejoices in the truth. 7 It bears all things, believes all things, hopes all things, endures all things. 1 Corinthians 13:4–7
 
 May that love enfold you in the days and weeks and months and years to come as together you continue to share each others' joys, understand each others' shortcomings, forgive each others' failings, sustain each other in all that lies ahead for you both. May you both find in your marriage and in each other true peace and happiness in your life together before God.

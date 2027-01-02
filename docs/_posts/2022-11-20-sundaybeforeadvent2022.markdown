@@ -42,7 +42,7 @@ Then there was the first of the two criminals crucified with him. In the midst o
 
 Again, he misses the point. It is precisely because he is the Christ that he cannot save himself.
 
-Paul expresses this beautifully in his letter to the Philippians, as he speaks of Jesus as one who, though he was in the form of God, did not regard equality with God as something to be exploited, but emptied himself, taking the form of a slave, being born in human likeness. And being found in human form, he humbled himself and became obedient to the point of death—even death on a cross. Therefore God also highly exalted him and gave him the name that is above every name, so that at the name of Jesus every knee should bend, in heaven and on earth and under the earth, and every tongue should confess that Jesus Christ is Lord, to the glory of God the Father. Philippians 2:6-11
+Paul expresses this beautifully in his letter to the Philippians, as he speaks of Jesus as one who, though he was in the form of God, did not regard equality with God as something to be exploited, but emptied himself, taking the form of a slave, being born in human likeness. And being found in human form, he humbled himself and became obedient to the point of death—even death on a cross. Therefore God also highly exalted him and gave him the name that is above every name, so that at the name of Jesus every knee should bend, in heaven and on earth and under the earth, and every tongue should confess that Jesus Christ is Lord, to the glory of God the Father. Philippians 2:6–11
 
 It falls to the second criminal to recognise in Jesus something of a King.
 

@@ -1,0 +1,21 @@
+{%- comment -%}
+  Sets picture and picture_alt for a sermon, and own_picture when it is the sermon's own.
+  In order: one chosen for it on the front page, its own picture (the small copy if there is one),
+  then the picture for its season. Call sermon-season.html first.
+{%- endcomment -%}
+{%- unless all_pictures -%}{%- assign all_pictures = site.static_files | where_exp: "f", "f.path contains '/assets/img/'" -%}{%- endunless -%}
+{%- assign own_picture = nil -%}
+{%- if include.post.og_image -%}
+  {%- assign small = include.post.og_image | replace: "/posts/", "/small/" | replace: ".png", ".jpg" -%}
+  {%- assign found = all_pictures | where: "path", small | first -%}
+  {%- unless found -%}{%- assign found = all_pictures | where: "path", include.post.og_image | first -%}{%- endunless -%}
+  {%- if found -%}{%- assign own_picture = found.path -%}{%- endif -%}
+{%- endif -%}
+{%- assign picture_alt = season.alt | default: "Drawing of people of several generations and backgrounds working side by side" -%}
+{%- assign picture = season.image | default: "parish" | prepend: "/assets/img/seasons/" | append: ".jpg" -%}
+{%- if own_picture -%}{%- assign picture = own_picture -%}{%- assign picture_alt = "Pencil drawing made for this sermon" -%}{%- endif -%}
+{%- for s in site.data.home.start -%}
+  {%- if include.post.path contains s.post -%}
+    {%- assign picture = s.image | prepend: "/assets/img/seasons/" | append: ".jpg" -%}{%- assign picture_alt = s.alt -%}{%- assign own_picture = picture -%}
+  {%- endif -%}
+{%- endfor -%}

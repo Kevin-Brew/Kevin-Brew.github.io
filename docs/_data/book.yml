@@ -1,0 +1,12 @@
+# The book "Remembering Who We Are".
+# Every buy button on the site stays hidden until buy_url holds a full address
+# starting with https://. To switch them on, paste the Amazon link between the quotes.
+buy_url: ""
+# Optional separate links for the book page. Each button appears once its link is filled in.
+hardback_url: ""
+kindle_url: ""
+
+title: "Remembering Who We Are"
+subtitle: "A collection of sermons from Canon Kevin Brew"
+button: "Buy on Amazon"
+cover: "/assets/img/book/remembering-who-we-are.jpg"

@@ -1,0 +1,9 @@
+{%- comment -%} Sets short to the first sentence of a summary, or the first two when both are brief {%- endcomment -%}
+{%- assign sentences = include.text | strip | replace: "St. ", "St " | replace: "Mr. ", "Mr " | replace: "Mrs. ", "Mrs " | replace: "Dr. ", "Dr " | replace: "Rev. ", "Rev " | split: ". " -%}
+{%- assign short = sentences[0] -%}
+{%- if sentences.size > 1 -%}
+  {%- assign two = short | append: ". " | append: sentences[1] -%}
+  {%- if two.size < 230 or short.size < 20 -%}{%- assign short = two -%}{%- endif -%}
+  {%- assign last = short | slice: -1, 1 -%}
+  {%- unless last == "." or last == "?" or last == "!" -%}{%- assign short = short | append: "." -%}{%- endunless -%}
+{%- endif -%}

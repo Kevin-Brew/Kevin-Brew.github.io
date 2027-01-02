@@ -1,0 +1,9 @@
+{% include buy-url.html url=site.data.book.buy_url %}
+{% if buy_url %}
+<aside class="band" aria-label="The book">
+  <div class="w read band-in">
+    <img src="{{ site.data.book.cover | relative_url }}" alt="Cover of {{ site.data.book.title }}" width="750" height="1200" loading="lazy">
+    <a class="btn" href="{{ buy_url | escape }}">{{ site.data.book.button }}</a>
+  </div>
+</aside>
+{% endif %}

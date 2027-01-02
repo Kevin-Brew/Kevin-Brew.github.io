@@ -1,6 +1,6 @@
 ---
 layout: tagpage
-title: "Posts tagged <i>Special_Occasions</i>" 
+title: Special occasions
 tag: Special_Occasions
 robots: noindex
 --- 

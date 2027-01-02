@@ -1,52 +1,16 @@
-<!DOCTYPE html>
-<html>
-{% include head.html %}
-
-<body>
-{% include header.html %}
-
-<div class="page-content">
-
-    <div class="wrapper">
-        <div class="blog">
-            <h1 class="page-heading">{{ page.title }}</h1>
-            {% include search-form.html %}
-
-            <b>Warning:</b> GPT 4 is doing its best but it can make mistakes! In the top of each file you will find a link to the original unmodified PDF, this is the source of truth.
-
-            {% for post in site.tags[page.tag] %}
-                  <div class="card">
-                    <h3><b>{{ post.date | date: "%-m/%-d/%y" }} :: <a href="{{ post.url | replace:".html","" | prepend: site.baseurl }}" class="blog-post-title">
-                      {{ post.title }}</a></b></h3>
-
-                    <div class="container">
-                        <div class="tag-pills">
-                            {% for tag in post.tags %}
-                            <a href="{{ site.baseurl }}/tag/{{ tag }}" class="tag-pill">{{ tag }}</a>
-                            {% endfor %}
-                            {% if post.tags.size > 0 %}
-                                <br>
-                            {% endif %}
-                        </div>
-
-                        <div class="image-container">
-                            <img src="{{ post.og_image }}" alt="blog" id="hp" onerror="this.style.display='none'"/>
-                        </div>
-                        <div class="text-container">
-                            <p>
-                            {{ post.blurb}}
-                            </p>
-                        </div>
-                    </div>
-                </div>
-        {% endfor %}
-
-        </div>
-    </div>
-</div>
-
-{% include footer.html %}
-
-{% include foot.html %}
-</body>
-</html>
+---
+layout: default
+---
+{%- assign posts = site.tags[page.tag] -%}
+{%- assign fallback = page.tag | replace: "_", " " -%}
+<section class="pale"><div class="w find">
+<h1>{{ page.title | default: fallback }}</h1>
+<p><a href="{{ "/sermons/" | relative_url }}">Search all the sermons</a></p>
+</div></section>
+<section class="w list">
+<h2>{{ posts.size }} {% if posts.size == 1 %}sermon{% else %}sermons{% endif %}, newest first</h2>
+<ul>
+{% assign all_pictures = site.static_files | where_exp: "f", "f.path contains '/assets/img/'" %}
+{% for post in posts %}{% include sermon-row.html post=post %}{% endfor %}
+</ul>
+</section>

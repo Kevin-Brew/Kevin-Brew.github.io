@@ -1,6 +1,6 @@
 ---
 layout: tagpage
-title: "Posts tagged <i>Crucial_Events</i>" 
+title: Crucial events
 tag: Crucial_Events
 robots: noindex
 --- 

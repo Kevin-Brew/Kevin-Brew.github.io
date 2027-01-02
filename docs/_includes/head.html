@@ -1,91 +1,34 @@
+{%- comment -%} picture and alt text come from sermon-picture.html on sermon pages {%- endcomment -%}
+{%- assign page_title = site.title -%}
+{%- if page.title and page.url != "/" -%}{%- assign page_title = page.title | strip_html | append: " | " | append: site.title -%}{%- endif -%}
+{%- if page.layout == "post" -%}{%- assign page_title = page.title | append: " | Canon Kevin Brew" -%}{%- endif -%}
+{%- assign page_description = page.blurb | default: page.description | default: site.description | strip_html | strip | escape -%}
+{%- assign page_url = page.url | replace: "index.html", "" | replace: ".html", "" | uri_escape | absolute_url -%}
+{%- assign share_picture = picture | default: page.picture | default: site.data.book.cover -%}
 <head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width initial-scale=1" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title | escape }}{% if paginator.page > 1 %}, page {{ paginator.page }}{% endif %}</title>
+  <meta name="description" content="{{ page_description }}">
+  <link rel="canonical" href="{{ page_url }}">
 
-  {% if site.tags != "" %}
-    {% include collecttags.html %}
-  {% endif %}
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:type" content="{% if page.layout == "post" %}article{% else %}website{% endif %}">
+  <meta property="og:url" content="{{ page_url }}">
+  <meta property="og:title" content="{{ page.title | default: site.title | strip_html | escape }}">
+  <meta property="og:description" content="{{ page_description }}">
+  <meta property="og:image" content="{{ share_picture | uri_escape | absolute_url }}">
+  <meta name="twitter:card" content="summary">
 
-  {% assign page_is_article = false %}
-  {% if page.layout == "post" %}{% assign page_is_article = true %}{% endif %}
+  <script>document.documentElement.className = 'js';</script>
+  <link rel="preload" href="{{ "/assets/fonts/eb-garamond-latin-wght-normal.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ "/assets/css/site.css" | relative_url }}?v={{ site.time | date: "%s" }}">
+  <script defer src="{{ "/assets/js/site.js" | relative_url }}?v={{ site.time | date: "%s" }}"></script>
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ "/feed.xml" | relative_url }}">
 
-  {% assign page_title = "" %}
-  {% if page.draft %}{% assign page_title = page_title | append: "[DRAFT] " %}{% endif %}
-  {% if page.title %}
-    {% assign page_title = page_title | append: site.title | append: " | " | append: page.title %}
-  {% else %}
-    {% assign page_title = site.title %}
-  {% endif %}
-
-  {% assign page_description = "" %}
-  {% if page.draft %}{% assign page_description = page_description | append: "[DRAFT] " %}{% endif %}
-  {% if page.blurb %}
-    {% assign page_description = page_description | append: page.blurb %}
-  {% else %}
-    {% assign page_description = site.description %}
-  {% endif %}
-
-  {% assign page_url = page.url | replace: "index.html","" | replace: ".html","" | prepend: site.baseurl | prepend: site.url %}
-
-  {% assign page_image = site.og_image | prepend: site.baseurl | prepend: site.url %}
-  {% if page.og_image %}
-    {% assign page_image = site.url + page.og_image %}
-  {% endif %}
-
-  {% for follow in site.footer.follow %}
-    {% if follow.name == 'Twitter' %}
-      {% assign twitter_username = follow.username %}
-      {% break %}
-    {% endif %}
-  {% endfor %}
-
-  <!-- Primary Meta Tags -->
-  <title>{{ page_title }}</title>
-  <meta name="title" content="{{ page_title }}"/>
-  <meta name="description" content="{{ page_description }}"/>
-
-  <!-- Open Graph / Facebook -->
-  <meta property="og:site_name" content="{{ page_title }}"/>
-  <meta property="og:type" content="{% if page_is_article %}article{% else %}website{% endif %}"/>
-  <meta property="og:url" content="{{ page_url }}"/>
-  <meta property="og:title" content="{{ page_title }}"/>
-  <meta property="og:description" content="{{ page_description }}"/>
-  <meta property="og:image" content="{{ page_image }}"/>
-
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image"/>
-  <meta property="twitter:url" content="{{ page_url }}"/>
-  <meta property="twitter:title" content="{{ page_title }}"/>
-  <meta property="twitter:description" content="{{ page_description }}"/>
-  <meta property="twitter:image" content="{{ page_image }}"/>
-  {% if twitter_username %}
-    <meta property="twitter:creator" content="{{ twitter_username }}"/>
-    <meta property="twitter:site" content="{{ twitter_username }}"/>
-  {% endif %}
-
-  <link rel="stylesheet" href="{{ "/assets/css/main.css" | absolute_url }}"/>
-  <link rel="stylesheet" href="{{ "/assets/css/custom.css" | absolute_url }}"/>
-  <link rel="canonical" href="{{ page_url }}"/>
-
-  <!-- insert favicons. use https://realfavicongenerator.net/ -->
-
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon_io/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon_io/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon_io/favicon-16x16.png">
-  <link rel="manifest" href="/assets/img/favicon_io/site.webmanifest">
-  <link rel="shortcut icon" href="/assets/img/favicon_io/favicon.ico">
-  <meta name="theme-color" content="#ffffff">
-
-  <!-- end custom head snippets -->
-
-  <!-- Google Analytics -->
-  <script>
-    window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
-    ga('create', "{{ site.google_analytics }}", "auto");
-    ga('send', "pageview");
-  </script>
-  <script async src="https://www.google-analytics.com/analytics.js"></script>
-
-
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ "/assets/img/favicon_io/apple-touch-icon.png" | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ "/assets/img/favicon_io/favicon-32x32.png" | relative_url }}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ "/assets/img/favicon_io/favicon-16x16.png" | relative_url }}">
+  <link rel="manifest" href="{{ "/assets/img/favicon_io/site.webmanifest" | relative_url }}">
+  <meta name="theme-color" content="#fcf4e5">
 </head>

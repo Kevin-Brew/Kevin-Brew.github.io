@@ -1,0 +1,69 @@
+---
+---
+{%- include sermon-season.html post=page -%}
+{%- include sermon-picture.html post=page -%}
+{%- comment -%}
+  Each sermon file opens with its tags and a link to the original. The page shows both in its own way,
+  so take the link's address and keep only what follows it.
+{%- endcomment -%}
+{%- assign pdf = nil -%}
+{%- assign body = content -%}
+{%- assign opening = content | split: "PDF</a></p>" | first -%}
+{%- if opening contains 'class="tag-pills"' and opening contains 'href="/assets/' and opening != content -%}
+  {%- assign pdf = opening | split: 'href="' | last | split: '"' | first -%}
+  {%- assign opening = opening | append: "PDF</a></p>" -%}
+  {%- assign body = content | remove_first: opening | strip -%}
+{%- endif -%}
+{%- comment -%} Leave out a first line that only repeats the title {%- endcomment -%}
+{%- assign first_line = body | split: "</p>" | first | append: "</p>" -%}
+{%- assign first_words = first_line | strip_html | strip | downcase -%}
+{%- assign title_words = page.title | strip | downcase -%}
+{%- if first_words == title_words -%}{%- assign body = body | remove_first: first_line -%}{%- endif -%}
+{%- assign minutes = body | strip_html | number_of_words | plus: 100 | divided_by: 200 | at_least: 1 -%}
+<!DOCTYPE html>
+<html lang="en">
+{% include head.html %}
+<body>
+{% include header.html %}
+<main id="main">
+<div class="season" style="background:{{ season.colour | default: "#6b5646" }};color:{{ season.text | default: "#fff" }}"><div class="w read">
+<a href="{{ "/sermons/" | relative_url }}{% if season %}?season={{ season.tag }}{% endif %}">{{ season.band | default: "All sermons" }}</a></div></div>
+<article class="w read sermon">
+<header class="sh">
+<div>
+<h1>{{ page.title | escape }}</h1>
+<p class="when"><time datetime="{{ page.date | date: "%Y-%m-%d" }}">{{ page.date | date: "%-d %B %Y" }}</time>. About {{ minutes }} {% if minutes == 1 %}minute{% else %}minutes{% endif %} to read.</p>
+<p class="sum">{{ page.blurb | escape }}</p>
+</div>
+<img src="{{ picture | uri_escape | relative_url }}" alt="{{ picture_alt | escape }}" width="560" height="560" class="si{% if own_picture %} own{% endif %}">
+</header>
+<div class="tools">
+<span class="js-only tools-size"><b>Text size</b>
+<button type="button" class="btn o sm" data-size="-2" aria-label="Smaller text">A</button>
+<button type="button" class="btn o sm big" data-size="2" aria-label="Larger text">A</button></span>
+{% if pdf %}<a class="btn o sm" href="{{ pdf | relative_url }}">Original PDF</a>{% endif %}
+<button type="button" class="btn o sm js-only" data-print>Print</button>
+</div>
+<div class="tx" id="sermon-text">
+{{ body }}
+</div>
+</article>
+{% include book-panel.html %}
+{%- comment -%} Read next: the sermons on either side of this one in the same season {%- endcomment -%}
+{%- assign group = site.posts -%}
+{%- if season -%}{%- assign group = site.tags[season.tag] -%}{%- endif -%}
+{%- assign at = 0 -%}
+{%- for p in group -%}{%- if p.url == page.url -%}{%- assign at = forloop.index0 -%}{%- break -%}{%- endif -%}{%- endfor -%}
+{%- assign last_start = group.size | minus: 3 | at_least: 0 -%}
+{%- assign from = at | minus: 1 | at_least: 0 | at_most: last_start -%}
+<section class="w read next">
+<h2>Read next</h2>
+<div>
+{% for p in group limit: 3 offset: from %}{% unless p.url == page.url %}{% include short-blurb.html text=p.blurb %}<a href="{{ p.url | replace: ".html", "" | uri_escape | relative_url }}" style="border-color:{{ season.colour | default: "#6b5646" }}"><span class="g">{{ p.title | escape }}</span><span class="dim">{{ p.date | date: "%-d %B %Y" }}</span><span>{{ short | escape }}</span></a>
+{% endunless %}{% endfor %}
+</div>
+</section>
+</main>
+{% include footer.html %}
+</body>
+</html>

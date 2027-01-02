@@ -1,6 +1,6 @@
 ---
 layout: tagpage
-title: "Posts tagged <i>Vestry</i>" 
+title: Parish meetings
 tag: Vestry
 robots: noindex
 --- 

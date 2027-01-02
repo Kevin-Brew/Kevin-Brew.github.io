@@ -1,6 +1,6 @@
 ---
 layout: tagpage
-title: "Posts tagged <i>Wedding</i>" 
+title: Weddings
 tag: Wedding
 robots: noindex
 --- 

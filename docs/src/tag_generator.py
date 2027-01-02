@@ -12,13 +12,21 @@ No plugins required.
 
 page_content = """---
 layout: tagpage
-title: "Posts tagged <i>{}</i>" 
+title: {}
 tag: {}
 robots: noindex
 --- 
 """
 
 
+
+# Plainer names for some tags, shown as the page heading
+names = {
+    'Proper': 'After Trinity', 'Wedding': 'Weddings', 'Funeral': 'Funerals', 'Vestry': 'Parish meetings',
+    'Church_of_Gaurdian_Spirit': 'Church of Guardian Spirit', 'Conor_Diocese': 'Connor Diocese',
+    'Mid_Week': 'Midweek services', 'Crucial_Events': 'Crucial events',
+    'Special_Occasions': 'Special occasions', 'School': 'Schools',
+}
 
 import glob
 import os
@@ -66,7 +74,7 @@ if not os.path.exists(tag_dir):
 for tag in total_tags:
     tag_filename = tag_dir + tag.replace(' ', '_') + '.md'
     f = open(tag_filename, 'a')
-    write_str = page_content.format(tag, tag)
+    write_str = page_content.format(names.get(tag, tag.replace('_', ' ')), tag)
         # '---\nlayout: tagpage\ntitle: \"Tag: ' + tag + '\"\ntag: ' + tag + '\nrobots: noindex\n---\n'
     f.write(write_str)
     f.close()

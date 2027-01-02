@@ -1,6 +1,6 @@
 ---
 layout: tagpage
-title: "Posts tagged <i>Church_of_Gaurdian_Spirit</i>" 
+title: Church of Guardian Spirit
 tag: Church_of_Gaurdian_Spirit
 robots: noindex
 --- 

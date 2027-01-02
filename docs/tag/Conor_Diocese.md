@@ -1,6 +1,6 @@
 ---
 layout: tagpage
-title: "Posts tagged <i>Conor_Diocese</i>" 
+title: Connor Diocese
 tag: Conor_Diocese
 robots: noindex
 --- 

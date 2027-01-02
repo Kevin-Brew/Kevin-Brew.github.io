@@ -1,6 +1,6 @@
 ---
 layout: tagpage
-title: "Posts tagged <i>School</i>" 
+title: Schools
 tag: School
 robots: noindex
 --- 

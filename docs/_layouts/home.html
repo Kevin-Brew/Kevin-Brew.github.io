@@ -1,0 +1,54 @@
+---
+layout: default
+---
+{% include buy-url.html url=site.data.book.buy_url %}
+<div class="w hero">
+<div class="htxt">
+<h1>Sermons by Canon Kevin Brew</h1>
+<p class="intro">Ordained in 1978, he served in Dublin and Mountmellick, then as rector of Ahoghill, outside Ballymena, through the ceasefires and Drumcree, and of Howth until he retired in 2021. More than 800 of his sermons are here to read, the earliest from 1979.</p>
+<form class="hs" action="{{ "/sermons/" | relative_url }}" role="search">
+<label for="hs">Search by subject, Bible passage, name or year</label>
+<input id="hs" name="q" class="in" type="search" placeholder="Good Samaritan">
+<button class="btn">Search sermons</button>
+</form>
+</div>
+<img class="hk" src="{{ "/assets/img/kevin-brew.jpg" | relative_url }}" alt="Pastel pencil drawing of Kevin Brew in surplice and gold stole, holding an open book">
+</div>
+<section class="gold">
+<div class="w bk">
+<img src="{{ site.data.book.cover | relative_url }}" alt="Cover of {{ site.data.book.title }}" class="cov" width="750" height="1200" loading="lazy">
+<div>
+<h2>The book: {{ site.data.book.title }}</h2>
+<p>Sixty-three of the sermons, chosen from across his ministry: the Christian year, weddings and funerals, and the Sundays when the news came into the pulpit.</p>
+<div class="btns">{% if buy_url %}<a class="btn" href="{{ buy_url | escape }}">{{ site.data.book.button }}</a>{% endif %}<a class="btn{% if buy_url %} o{% endif %}" href="{{ "/book/" | relative_url }}">See inside the book</a></div>
+</div>
+</div>
+</section>
+<section class="w sec">
+<h2>Good places to start</h2>
+<div class="picks">
+{% for s in site.data.home.start %}{% assign path = s.post | prepend: "_posts/" | append: ".markdown" %}{% assign post = site.posts | where: "path", path | first %}<a href="{{ post.url | replace: ".html", "" | uri_escape | relative_url }}" class="pk">
+<img src="{{ "/assets/img/seasons/" | append: s.image | append: ".jpg" | relative_url }}" alt="{{ s.alt | escape }}" width="700" height="700" loading="lazy">
+<h3>{{ post.title }}</h3>
+<p class="dim">{{ post.date | date: "%-d %B %Y" }}</p>
+<p>{{ s.text }}</p>
+</a>
+{% endfor %}</div>
+</section>
+<section class="pale">
+<div class="w sec">
+<h2>From the parishes, and from the news</h2>
+<div class="eras">
+{% for e in site.data.home.parishes %}<section>
+<h3>{{ e.name }}</h3><p><b>{{ e.years }}</b></p><p class="era">{{ e.text }}</p>
+<ul>{% for s in e.sermons %}{% assign path = s.post | prepend: "_posts/" | append: ".markdown" %}{% assign post = site.posts | where: "path", path | first %}<li><span class="dim">{{ post.date | date: "%Y" }}</span><a class="l" href="{{ post.url | replace: ".html", "" | uri_escape | relative_url }}"><b>{{ post.title }}</b><br>{{ s.note }}</a></li>{% endfor %}</ul></section>
+{% endfor %}</div>
+</div>
+</section>
+<section class="w sec">
+<h2>Through the church year</h2>
+<div class="seas">
+{% for s in site.data.seasons %}{% if s.group == "season" %}<a href="{{ "/sermons/" | relative_url }}?season={{ s.tag }}" class="sea" data-season="{{ s.tag }}" style="background:{{ s.colour }};color:{{ s.text }}"><span class="g">{{ s.name }}</span><span>{{ site.tags[s.tag].size }} sermons</span></a>
+{% endif %}{% endfor %}</div>
+<div class="btns occ"><b>Or by occasion</b>{% for s in site.data.seasons %}{% if s.group == "occasion" %}<a href="{{ "/sermons/" | relative_url }}?season={{ s.tag }}" class="btn o">{{ s.name }}</a>{% endif %}{% endfor %}</div>
+</section>

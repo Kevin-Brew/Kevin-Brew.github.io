@@ -1,135 +1,28 @@
-<!DOCTYPE html>
-<html>
-{% include head.html %}
-
-<body>
-{% include header.html %}
-
-<div class="page-content">
-
-    <div class="wrapper">
-        <div class="blog">
-<!--            <h1 class="page-heading">{{ page.title }}</h1>-->
-            {% include search-form.html %}
-
-
-<!--            {% include archive.html %}-->
-<!--            <br>-->
-
-            <div class="tag-pills">
-            {% assign sorted_tags = site.tags | sort %}
-                {% for tag in sorted_tags %}
-<!--                <a href="{{ site.baseurl }}/tag/{{ tag[0] | slugify }}" class="tag-pill">{{ tag[0] }} ({{ tag[1].size }}) </a>-->
-                <a href="{{ site.baseurl }}/tag/{{ tag[0] }}" class="tag-pill">{{ tag[0] }} ({{ tag[1].size }}) </a>
-
-            {% endfor %}
-            </div>
-
-
-            {{ content }}
-
-            <p class="blog-post-list">
-            <!-- This loops through the paginated posts -->
-            {% for post in paginator.posts %}
-                <div class="card">
-                    <h3><b>{{ post.date | date: "%-m/%-d/%y" }} :: <a href="{{ post.url | replace:".html","" | prepend: site.baseurl }}" class="blog-post-title">
-                      {{ post.title }}</a></b></h3>
-
-                    <div class="container">
-                        <div class="tag-pills">
-                            {% for tag in post.tags %}
-                            <a href="{{ site.baseurl }}/tag/{{ tag }}" class="tag-pill">{{ tag }}</a>
-                            {% endfor %}
-                            {% if post.tags.size > 0 %}
-                                <br>
-                            {% endif %}
-                        </div>
-
-                        <div class="image-container">
-                            <img src="{{ post.og_image }}" alt="blog" id="hp" onerror="this.style.display='none'"/>
-                        </div>
-                        <div class="text-container">
-                            <p>
-                            {{ post.blurb}}
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-
-
-
-<!--                <div class="card">-->
-<!--                  <h3><b>{{ post.date | date: "%-m/%-d/%y" }} :: <a href="{{ post.url | replace:".html","" | prepend: site.baseurl }}" class="blog-post-title">-->
-<!--                      {{ post.title }}-->
-<!--                </a></b></h3>-->
-
-<!--                  <div class="container">-->
-
-<!--                    {% if post.blurb != true %}-->
-<!--                    <p>-->
-<!--                        {% if post.og_image %}-->
-<!--                        <img src="{{ post.og_image }}" alt="blog" id="hp">-->
-<!--                        {% endif %}-->
-<!--                        -->
-<!--                    </p>-->
-<!--                        {% endif %}-->
-<!--                  </div>-->
-<!--                </div>-->
-            {% endfor %}
-            </p>
-
-            <!-- Pagination links -->
-            <div class="pagination">
-              {% if paginator.previous_page %}
-                <a href="{{ paginator.previous_page_path }}" class="previous">
-                  Previous
-                </a>
-              {% else %}
-                <span class="previous">Previous</span>
-              {% endif %}
-              <span class="page_number ">
-                Page: {{ paginator.page }} of {{ paginator.total_pages }}
-              </span>
-              {% if paginator.next_page %}
-                <a href="{{ paginator.next_page_path }}" class="next">Next</a>
-              {% else %}
-                <span class="next ">Next</span>
-              {% endif %}
-            </div>
-
-            {% if paginator.total_pages > 1 %}
-            <div class="pagination">
-              {% if paginator.previous_page %}
-                <a href="{{ paginator.previous_page_path | relative_url }}">&laquo; Prev</a>
-              {% else %}
-                <span>&laquo; Prev</span>
-              {% endif %}
-
-              {% for page in (1..paginator.total_pages) %}
-                {% if page == paginator.page %}
-                  <em>{{ page }}</em>
-                {% elsif page == 1 %}
-                  <a href="{{ '/' | relative_url }}">{{ page }}</a>
-                {% else %}
-                  <a href="{{ site.paginate_path | relative_url | replace: ':num', page }}">{{ page }}</a>
-                {% endif %}
-              {% endfor %}
-
-              {% if paginator.next_page %}
-                <a href="{{ paginator.next_page_path | relative_url }}">Next &raquo;</a>
-              {% else %}
-                <span>Next &raquo;</span>
-              {% endif %}
-            </div>
-            {% endif %}
-        </div>
-    </div>
-</div>
-
-{% include footer.html %}
-
-{% include foot.html %}
-</body>
-</html>
-
+---
+layout: default
+---
+<section class="pale"><div class="w find">
+<h1>Find a sermon</h1>
+<form class="js-only" id="find" role="search">
+<div class="find-q"><label for="q">Search by subject, Bible passage, name or year</label><input id="q" name="q" class="in" type="search" autocomplete="off" placeholder="For example: harvest, Covid, Luke 10"></div>
+<div class="find-y"><label for="years">When</label><select id="years" name="years" class="in"><option value="">Any year</option><option value="1979-2004">1979 to 2004</option><option value="2005-2009">2005 to 2009</option><option value="2010-2014">2010 to 2014</option><option value="2015-2021">2015 to 2021</option><option value="2022-2999">2022 to now</option></select></div>
+</form>
+<div class="chips js-only" role="group" aria-label="Season or occasion">
+<button type="button" class="chip" aria-pressed="true" data-season=""><span aria-hidden="true" style="background:#fffdf7"></span>Everything</button>
+{% for s in site.data.seasons %}<button type="button" class="chip" aria-pressed="false" data-season="{{ s.tag }}"><span aria-hidden="true" style="background:{{ s.colour }}"></span>{{ s.name }}</button>
+{% endfor %}</div>
+</div></section>
+<section class="w list" id="list" data-index="{{ "/assets/data/sermons.json" | relative_url }}?v={{ site.time | date: "%s" }}" data-text="{{ "/search.json" | relative_url }}?v={{ site.time | date: "%s" }}" data-page="{{ paginator.page }}">
+<h2 aria-live="polite" id="count">{{ site.posts.size }} sermons, newest first{% if paginator.page > 1 %}, page {{ paginator.page }} of {{ paginator.total_pages }}{% endif %}</h2>
+<ul id="rows">
+{% assign all_pictures = site.static_files | where_exp: "f", "f.path contains '/assets/img/'" %}
+{% for post in paginator.posts %}{% include sermon-row.html post=post %}{% endfor %}
+</ul>
+<p id="none" hidden>No sermon matches that. Try one word, or choose “Any year”.</p>
+<button type="button" class="btn" id="more" hidden>Show 20 more</button>
+<nav class="pager" id="pager" aria-label="Pages">
+{% if paginator.previous_page %}<a class="btn o" href="{{ paginator.previous_page_path | replace: "index.html", "" | relative_url }}">Newer sermons</a>{% endif %}
+{% if paginator.next_page %}<a class="btn o" href="{{ paginator.next_page_path | relative_url }}">Older sermons</a>{% endif %}
+</nav>
+</section>
+<script defer src="{{ "/assets/js/sermons.js" | relative_url }}?v={{ site.time | date: "%s" }}"></script>

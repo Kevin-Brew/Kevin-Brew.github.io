@@ -1,6 +1,6 @@
 ---
 layout: tagpage
-title: "Posts tagged <i>Mid_Week</i>" 
+title: Midweek services
 tag: Mid_Week
 robots: noindex
 --- 

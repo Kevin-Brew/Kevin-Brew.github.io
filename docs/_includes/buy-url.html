@@ -1,0 +1,4 @@
+{%- comment -%} Sets buy_url to the address in include.url, or to nothing unless it starts with https:// {%- endcomment -%}
+{%- assign buy_url = include.url | strip -%}
+{%- assign buy_start = buy_url | slice: 0, 8 -%}
+{%- unless buy_start == "https://" -%}{%- assign buy_url = nil -%}{%- endunless -%}

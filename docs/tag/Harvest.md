@@ -1,6 +1,6 @@
 ---
 layout: tagpage
-title: "Posts tagged <i>Harvest</i>" 
+title: Harvest
 tag: Harvest
 robots: noindex
 --- 

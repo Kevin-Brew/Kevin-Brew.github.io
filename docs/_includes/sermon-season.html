@@ -1,0 +1,10 @@
+{%- comment -%}
+  Sets season to the entry in _data/seasons.yml that decides a sermon's colour and picture,
+  or to nothing when none of its tags are there. Use: include sermon-season.html post=post
+{%- endcomment -%}
+{%- assign season = nil -%}
+{%- for s in site.data.seasons -%}
+  {%- if include.post.tags contains s.tag -%}
+    {%- if season == nil or s.priority < season.priority -%}{%- assign season = s -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}

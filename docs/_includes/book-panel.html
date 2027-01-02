@@ -1,14 +1,9 @@
-{% assign book = site.data.book %}
-{% assign book_url_start = book.buy_url | strip | slice: 0, 8 %}
-{% if book_url_start == "https://" %}
-<aside class="book-panel" aria-label="The book">
-  <a class="book-panel-cover" href="{{ book.buy_url | strip | escape }}" tabindex="-1" aria-hidden="true">
-    <img src="{{ book.cover | prepend: site.baseurl }}" alt="" width="400" height="640" loading="lazy"/>
-  </a>
-  <div class="book-panel-text">
-    <p class="book-panel-title">{{ book.title }}</p>
-    <p>{{ book.subtitle }}</p>
-    <a class="book-panel-button" href="{{ book.buy_url | strip | escape }}">{{ book.button }}</a>
+{% include buy-url.html url=site.data.book.buy_url %}
+{% if buy_url %}
+<aside class="band" aria-label="The book">
+  <div class="w read band-in">
+    <img src="{{ site.data.book.cover | relative_url }}" alt="Cover of {{ site.data.book.title }}" width="750" height="1200" loading="lazy">
+    <a class="btn" href="{{ buy_url | escape }}">{{ site.data.book.button }}</a>
   </div>
 </aside>
 {% endif %}

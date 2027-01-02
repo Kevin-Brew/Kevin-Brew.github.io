@@ -1,15 +1,5 @@
 ---
 ---
-
-[
-  {% for post in site.posts %}
-    {
-      "title"    : "{{ post.title }}",
-      "url"      : "{{ site.baseurl }}{{ post.url }}",
-      "date"     : "{{ post.date | date_to_string }}",
-      "description" : "{{ post.content | strip_html | strip_newlines | escape }}",
-      "og_image" : "{{ post.og_image }}",
-      "blurb" : "{{ post.blurb }}"
-    } {% unless forloop.last %},{% endunless %}
-  {% endfor %}
-]
+{%- comment -%} The words of every sermon, in the same order as assets/data/sermons.json. Loaded only when someone searches. {%- endcomment -%}
+[{% for post in site.posts %}{{ post.content | split: "PDF</a></p>" | last | strip_html | normalize_whitespace | prepend: " " | prepend: post.blurb | jsonify }}{% unless forloop.last %},
+{% endunless %}{% endfor %}]

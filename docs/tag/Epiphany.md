@@ -1,6 +1,6 @@
 ---
 layout: tagpage
-title: "Posts tagged <i>Epiphany</i>" 
+title: Epiphany
 tag: Epiphany
 robots: noindex
 --- 

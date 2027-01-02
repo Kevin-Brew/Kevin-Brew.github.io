@@ -1,0 +1,34 @@
+---
+layout: default
+title: Remembering Who We Are
+description: Sixty-three sermons by Canon Kevin Brew, from a ministry that began in Dublin in 1978. What is in the book, and about the author.
+---
+{% assign book = site.data.book %}
+<section class="gold"><div class="w bookhead">
+<img src="{{ book.cover | relative_url }}" alt="Cover of {{ book.title }}" width="750" height="1200">
+<div>
+<h1>{{ book.title }}</h1>
+<p class="g sub">{{ book.subtitle }}</p>
+<p>Sixty-three sermons from a ministry that began in Dublin in 1978 and ran through the Troubles, the peace, the Celtic Tiger and the pandemic. They were written for particular people on particular Sundays, at fonts, weddings and funerals, and in weeks when nobody knew what to say.</p>
+{% include buy-url.html url=book.hardback_url %}{% assign hardback = buy_url %}{% include buy-url.html url=book.kindle_url %}{% assign kindle = buy_url %}{% include buy-url.html url=book.buy_url %}
+{% if buy_url %}<div class="btns"><a class="btn" href="{{ buy_url | escape }}">{% if hardback or kindle %}Buy the paperback{% else %}{{ book.button }}{% endif %}</a>{% if hardback %}<a class="btn o" href="{{ hardback | escape }}">Hardback</a>{% endif %}{% if kindle %}<a class="btn o" href="{{ kindle | escape }}">Kindle</a>{% endif %}</div>
+{% if hardback or kindle %}<p>Sold through Amazon.</p>{% endif %}{% else %}<p><b>Not on sale yet.</b></p>{% endif %}
+</div></div></section>
+<section class="w quote">
+<blockquote class="g">“We remember who we are, as individuals and as a community, whose we are and whom we serve.”</blockquote>
+<p>From the title sermon, preached on 26 July 2026</p>
+</section>
+<section class="pale"><div class="w sec">
+<h2>What is in it</h2>
+<div class="parts">
+<div><img src="{{ "/assets/img/seasons/advent.jpg" | relative_url }}" alt="Drawing of a figure with open arms among flowers" width="700" height="700" loading="lazy"><h3>The Christian year</h3><p>From Advent to the Sunday before Advent, with the same season seen again across fifteen or thirty years.</p></div>
+<div><img src="{{ "/assets/img/seasons/wedding.jpg" | relative_url }}" alt="Drawing of two trees grown together" width="700" height="700" loading="lazy"><h3>The occasions of life</h3><p>Baptisms, weddings, funerals, harvest and parish life, including the funeral of Kevin’s own brother Randal.</p></div>
+<div><img src="{{ "/assets/img/seasons/public.jpg" | relative_url }}" alt="Drawing of hands holding a broken heart together" width="700" height="700" loading="lazy"><h3>Faith in public</h3><p>Remembrance Sundays, the Northern Ireland peace process, and the Sundays after September 11 and the Paris attacks.</p></div>
+</div></div></section>
+<section class="w kevin" id="kevin">
+<div><h2>About Kevin Brew</h2>
+<p>Kevin grew up in Birmingham and came to Trinity College Dublin as a student in 1968. He was ordained in 1978 and served in Raheny and Coolock, in Finglas, and in Mountmellick in the Irish Midlands.</p>
+<p>He was Rector of Ahoghill, outside Ballymena, from 1989 to 2005, and Rector of Howth from 2005 until he retired in 2021. He still preaches, in parishes in Dublin and Co. Antrim.</p>
+{% assign named = site.posts | where: "path", "_posts/2026-07-26-proper122026 - St Patricks.markdown" | first %}<p><a class="l" href="{{ named.url | replace: ".html", "" | relative_url }}"><b>Read the sermon that named the book</b></a></p></div>
+<img src="{{ "/assets/img/kevin-brew.jpg" | relative_url }}" alt="Pastel pencil drawing of Kevin Brew" loading="lazy">
+</section>

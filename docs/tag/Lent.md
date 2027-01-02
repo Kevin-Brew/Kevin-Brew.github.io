@@ -1,6 +1,6 @@
 ---
 layout: tagpage
-title: "Posts tagged <i>Lent</i>" 
+title: Lent
 tag: Lent
 robots: noindex
 --- 

@@ -1,0 +1,7 @@
+{%- include sermon-season.html post=include.post -%}
+{%- include sermon-picture.html post=include.post -%}
+{%- include short-blurb.html text=include.post.blurb -%}
+<li><a href="{{ include.post.url | replace: ".html", "" | uri_escape | relative_url }}" class="row">
+<img src="{{ picture | uri_escape | relative_url }}" alt="" width="104" height="104" loading="lazy"{% if own_picture %} class="own"{% endif %}>
+<span class="rt"><span class="g">{{ include.post.title | escape }}</span><span>{{ short | escape }}</span></span>
+<span class="rd"><b>{{ include.post.date | date: "%-d %B %Y" }}</b><span>{{ season.name }}</span></span></a></li>

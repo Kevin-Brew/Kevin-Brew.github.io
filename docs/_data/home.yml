@@ -1,0 +1,45 @@
+# The sermons picked out on the front page.
+# post: the sermon's file name in _posts, without the ending
+start:
+  - post: 2016-07-10-proper102016
+    image: baptism
+    alt: Drawing of people of different backgrounds planting a tree together
+    text: The Good Samaritan, read just after the Brexit vote, with a memory of friendships made in a cancer hospital.
+  - post: 2012-02-12-2bflent2012famserv
+    image: earth
+    alt: Drawing of the Earth seen from space
+    text: A family service about the size of the universe and God’s care for something as small as us.
+  - post: 1996-07-14-1996-08-14-proper10-Sunday-after-Drumcree
+    image: public
+    alt: Drawing of hands holding a broken heart together
+    text: Preached in Ahoghill on the Sunday after Drumcree, with Christ weeping over a divided city.
+  - post: 2012-12-25-christmas2012
+    image: christmas
+    alt: Drawing of a flower growing in a dark crack with light falling on it
+    text: Christmas Day, by way of the 1914 truce, a prison in Singapore and Enniskillen.
+
+parishes:
+  - name: Ahoghill, Co. Antrim
+    years: Rector 1989 to 2005
+    text: Only a few sermons survive from these years, several of them from the hardest weeks.
+    sermons:
+      - {post: 1994-08-30-1994-08-30-Trinity14-IRA-ceasefires, note: The Sunday after the IRA ceasefire}
+      - {post: 1996-08-18-1996-08-16-proper15-Intimidation-in-Ahoghill, note: Police families and businesses under threat}
+      - {post: 1998-05-17-1998-05-17-6ofeaster-Good-Friday-Referendum, note: Five days before the vote}
+      - {post: 2001-09-16-2001-09-11-Sunday-after-911, note: The Sunday after the attacks}
+  - name: Howth, Co. Dublin
+    years: Rector 2005 to 2021
+    text: "Most of the archive comes from here: boom, crash, and the first months of Covid."
+    sermons:
+      - {post: 2011-05-22-5ofeaster2011, note: After the Queen’s visit to Ireland}
+      - {post: 2015-11-22-proper282015pariskillings, note: Where is God in this?}
+      - {post: 2018-05-27-trinity2018, note: To people who voted on both sides}
+      - {post: 2021-06-20-proper72021 - retirement, note: His retirement}
+  - name: In retirement
+    years: Since 2021
+    text: Still preaching, in parishes in Dublin and Co. Antrim.
+    sermons:
+      - {post: 2023-11-12-2023-11-12-proper27-remembrance, note: "Remembrance Sunday, Booterstown"}
+      - {post: 2025-04-27-2ofeaster2025 - St Patrick_s, note: "St Patrick’s, Jordanstown"}
+      - {post: 2026-04-05-easter2026 - Craigyhill, note: Craigyhill and Cairncastle}
+      - {post: 2026-07-26-proper122026 - St Patricks, note: The sermon that named the book}

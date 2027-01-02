@@ -1,6 +1,6 @@
 ---
 layout: tagpage
-title: "Posts tagged <i>Proper</i>" 
+title: After Trinity
 tag: Proper
 robots: noindex
 --- 

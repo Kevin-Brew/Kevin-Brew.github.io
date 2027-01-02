@@ -1,0 +1,14 @@
+# The church year and the occasions, in the order they appear on the site.
+# tag: the word used under "tags" in each sermon
+# priority: when a sermon has several tags, the lowest number decides its colour and picture
+- {tag: Advent, name: Advent, band: Advent, group: season, priority: 10, colour: "#56386b", text: "#fff", image: advent, alt: "Drawing of a figure with open arms among flowers"}
+- {tag: Christmas, name: Christmas, band: Christmas, group: season, priority: 6, colour: "#f1d48e", text: "#34271f", image: christmas, alt: "Drawing of a flower growing in a dark crack with light falling on it"}
+- {tag: Epiphany, name: Epiphany, band: Epiphany, group: season, priority: 8, colour: "#f7e6bd", text: "#34271f", image: epiphany, alt: "Drawing of a lone figure looking across mountains to a great moon and stars"}
+- {tag: Lent, name: Lent, band: Lent, group: season, priority: 7, colour: "#6d4a82", text: "#fff", image: lent, alt: "Drawing of a packed suitcase, walking boots and a compass"}
+- {tag: Holy_Week, name: Holy Week, band: Holy Week, group: season, priority: 5, colour: "#982d27", text: "#fff", image: funeral, alt: "Drawing of a dark tree-lined passage opening onto a sunlit path"}
+- {tag: Easter, name: Easter, band: Easter, group: season, priority: 9, colour: "#eac46c", text: "#34271f", image: easter, alt: "Drawing of trees with deep roots under a rising sun"}
+- {tag: Proper, name: After Trinity, band: Sundays after Trinity, group: season, priority: 11, colour: "#456339", text: "#fff", image: trinity, alt: "Drawing of a dove above a pair of scales, with people gathered round"}
+- {tag: Wedding, name: Weddings, band: Weddings, group: occasion, priority: 1, colour: "#fff", text: "#34271f", image: wedding, alt: "Drawing of two trees grown together"}
+- {tag: Funeral, name: Funerals, band: Funerals, group: occasion, priority: 2, colour: "#34271f", text: "#fff", image: funeral, alt: "Drawing of a dark tree-lined passage opening onto a sunlit path"}
+- {tag: Harvest, name: Harvest, band: Harvest, group: occasion, priority: 3, colour: "#a86a1e", text: "#fff", image: harvest, alt: "Drawing of an open hand holding a seedling above a market"}
+- {tag: Vestry, name: Parish meetings, band: Parish meetings, group: occasion, priority: 4, colour: "#8d8373", text: "#34271f", image: parish, alt: "Drawing of people of several generations and backgrounds working side by side"}

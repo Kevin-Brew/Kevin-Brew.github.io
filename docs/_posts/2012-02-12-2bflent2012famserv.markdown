@@ -20,15 +20,48 @@ Not so very long ago we celebrated Christmas, the birth of Jesus. This Sunday we
 
 With the help of a few pictures I just want to think not just about this world in which we live but the whole Universe of which we are just a little bit. It is hard at times to get our heads around how big the universe is.
 
-This is a picture taken by the Hubble Space Telescope of the Seagull Nebula, a group of stars 3,800 light years away – that means it took 3,800 years for the light to travel from these stars to the Earth – it takes only 15 minutes for the light to travel from the Sun to the Earth. Working on the basis of that – if the distance between the Earth and the Sun were scaled down to just 1cm, that beauty would be 2,500 km away. This Universe that God has made is massive.
+<figure style="text-align: center; margin: 1.5rem 0;">
+  <img src="/assets/img/content/universe-and-us/seagull-nebula.jpg" alt="Drawing of the Seagull Nebula: glowing clouds of dust and bright stars" style="width: 70%; display: inline-block;">
+  <figcaption><em>The Seagull Nebula, 3,800 light years from Earth</em></figcaption>
+</figure>
+
+This is a picture taken by the Hubble Space Telescope of the Seagull Nebula, a group of stars 3,800 light years away – that means it took 3,800 years for the light to travel from these stars to the Earth – it takes only 8 minutes for the light to travel from the Sun to the Earth. Working on the basis of that – if the distance between the Earth and the Sun were scaled down to just 1cm, that beauty would be 2,500 km away. This Universe that God has made is massive.
+
+<figure style="text-align: center; margin: 1.5rem 0;">
+  <img src="/assets/img/content/universe-and-us/saturn.jpg" alt="Drawing of Saturn and its rings" style="width: 48%; display: inline-block;">
+  <img src="/assets/img/content/universe-and-us/earth.jpg" alt="Drawing of the Earth seen from space" style="width: 48%; display: inline-block;">
+  <figcaption><em>Saturn and Earth</em></figcaption>
+</figure>
 
 Then around the stars are planets. Around our own Sun we have a number of planets including Saturn and our own Earth. Saturn has these beautiful rings. Because it is so far out from the Sun it is very cold so no life can live on it. But our Earth is very different. It is just the right temperature for water to exist, has just the right atmosphere – it is home for a wonderful variety of life.
 
+<figure style="text-align: center; margin: 1.5rem 0;">
+  <img src="/assets/img/content/universe-and-us/lava-tube-microbes.jpg" alt="Drawing of long, rough-coated microbes on rock" style="width: 48%; display: inline-block;">
+  <img src="/assets/img/content/universe-and-us/antarctic-microbes.jpg" alt="Drawing of a chain of rounded, wrinkled microbes" style="width: 48%; display: inline-block;">
+  <figcaption><em>Microbes from the wall of a lava tube, and from deep beneath an Antarctic ice shelf</em></figcaption>
+</figure>
+
 We have tiny life forms, microbes that can exist in a wide variety of places, from the wall of a volcanic lava tube to deep down in the Antarctic Ocean, in total darkness and very cold temperatures.
+
+<figure style="text-align: center; margin: 1.5rem 0;">
+  <img src="/assets/img/content/universe-and-us/baby.jpg" alt="Drawing of a baby in the womb, as in an ultrasound scan" style="width: 70%; display: inline-block;">
+  <figcaption><em>A baby in the womb</em></figcaption>
+</figure>
 
 Then of course there is the miracle of you and me. This is a picture of a baby in the womb, a full 6 months before he was born.
 
+<figure style="text-align: center; margin: 1.5rem 0;">
+  <img src="/assets/img/content/universe-and-us/dna.jpg" alt="Drawing of a cell, a chromosome and the DNA double helix" style="width: 70%; display: inline-block;">
+  <figcaption><em>DNA, the molecule of life: a cell, a chromosome and the double helix</em></figcaption>
+</figure>
+
 Then each life form, from the tiniest microbe, the biggest whale, you and me, each has its own DNA, in every cell of its body that contains a code which will determine the colour of my eyes, how tall I am going to grow, colour of my hair, my eyes, my skin.
+
+<figure style="text-align: center; margin: 1.5rem 0;">
+  <img src="/assets/img/content/universe-and-us/molecule-microscope.jpg" alt="Drawing of a molecule of five joined rings as soft lines of light" style="width: 48%; display: inline-block;">
+  <img src="/assets/img/content/universe-and-us/molecule-model.jpg" alt="Drawing of a ball-and-stick model of the same molecule" style="width: 48%; display: inline-block;">
+  <figcaption><em>A molecule of pentacene, 1.4 nanometres long, made of 22 carbon and 14 hydrogen atoms: drawn as the microscope senses it, and as a model</em></figcaption>
+</figure>
 
 Going down even smaller we get to the atoms and molecules that make up everything. This picture, taken by one of the most powerful microscopes in the world, shows the structure of a molecule, how the atoms are joined together to make it.
 
@@ -39,3 +72,7 @@ The Bible takes us a stage further than amazement at this wonderful world. It go
 That is where Christ fits in – present at the very start of creation, he comes and lives among us to show us God’s love and how God wants us to live.
 
 Let us go out from this place with something of the innocent wonder of a child at the glory of this earth, this universe in which we are set, reminding ourselves that the God who made all of this has an abiding care for you and for me. Let us show something of that wonder in simple care and service of one another in the week to come.
+
+---
+
+*The drawings follow the slides Kevin showed with this sermon and were made with an image-generation tool. The nebula is drawn after an image by NASA/JPL-Caltech/UCLA, Saturn after NASA, ESA and Erich Karkoschka (University of Arizona), and the Earth after NASA. The lava tube microbes are adapted from J. L. Gonzalez-Pimentel and others, "Prokaryotic communities from a lava tube cave in La Palma Island (Spain) are involved in the biogeochemical cycle of major elements", [PeerJ 9 (2021), e11386](https://doi.org/10.7717/peerj.11386), and the Antarctic microbes from A. Llorenç-Vicedo and others, [mSphere 9 (2024), e00073-24](https://doi.org/10.1128/msphere.00073-24), both under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The time sunlight takes to reach the Earth has been corrected from 15 minutes to 8; the original PDF is unchanged.*
